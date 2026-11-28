@@ -173,7 +173,7 @@ def harcama_bul(metin):
 
 DURAK = set(
     "cekilisi cekilis cekilisleri kampanyasi kampanya kampanyalari ve ile kazan kazanma sansi firsati "
-    "buyuk odul odulu odullu adet yeni mobil ocak subat mart nisan mayis haziran temmuz agustos eylul "
+    "buyuk odul odulu odullu adet yeni ocak subat mart nisan mayis haziran temmuz agustos eylul "
     "ekim kasim aralik a.s as sti ltd tic san".split()
 )
 
@@ -199,11 +199,23 @@ def ayni_mi(a, b):
     ilk_b = re.findall(r"[a-z0-9]+", sade(b.get("baslik")))[:1]
     if not ilk_a or ilk_a != ilk_b:
         return False
-    if "markampanya" in (a.get("kaynak"), b.get("kaynak")):
+    # markampanya'da tarih yok: daha zengin bir kaynakta ayni marka varsa onu goster
+    if a.get("kaynak") == "markampanya":
         return True
-    if a.get("son_katilim") and a.get("son_katilim") == b.get("son_katilim"):
-        return True
+    if b.get("kaynak") == "markampanya":
+        return False
     ka, kb = anahtar_kelimeler(a.get("baslik")), anahtar_kelimeler(b.get("baslik"))
+    ta, tb = a.get("son_katilim"), b.get("son_katilim")
+    if ta and tb:
+        if abs((date.fromisoformat(ta) - date.fromisoformat(tb)).days) > 1:
+            return False
+        # tarih ayni: marka disinda ortak kelime varsa ya da bir taraf sadece markaysa ayni
+        ea, eb = ka - set(ilk_a), kb - set(ilk_b)
+        if not ea or not eb or ea & eb:
+            return True
+        # "Obilet Jeep" / "Obilet 15. Yil": birinin basligindaki kelime digerinin odulunde geciyor mu
+        oa, ob = sade(a.get("odul") or ""), sade(b.get("odul") or "")
+        return any(re.search(rf"\b{k}\b", ob) for k in ea) or any(re.search(rf"\b{k}\b", oa) for k in eb)
     return bool(ka and kb) and len(ka & kb) / len(ka | kb) >= 0.5
 
 
@@ -257,9 +269,12 @@ def kaynak_cekilisevi(durum, gorulen):
         if isinstance(d, dict) and isinstance(d.get("data"), dict):
             d = d["data"]
         duz = {}
-        _duzle(d, "", duz)
+        _duzle({k: v for k, v in d.items() if k != "ikramiyeler"}, "", duz)
         anahtarlar.update(duz.keys())
         o.update(_cekilisevi_detay(duz))
+        odul = _cekilisevi_odul(d.get("ikramiyeler"))
+        if odul:
+            o["odul"] = odul
         o["detay"] = True
     if anahtarlar:
         durum["detay_alanlari"] = sorted(anahtarlar)[:60]
@@ -299,11 +314,28 @@ def _cekilisevi_detay(duz):
     kosul = bul("katil") or bul("sart") or ""
     kosul = BeautifulSoup(str(kosul), "html.parser").get_text(" ") if "<" in str(kosul) else str(kosul)
     out["katilim"] = harcama_bul(kosul)
-    odul = bul("ikramiye", haric=("tarih", "teslim")) or bul("odul", haric=("tarih",)) or bul("hediye", haric=("tarih",))
-    if odul:
-        odul = BeautifulSoup(str(odul), "html.parser").get_text(" ") if "<" in str(odul) else str(odul)
-        out["odul"] = bosluk(odul)[:120]
     return out
+
+
+def _cekilisevi_odul(ikramiyeler):
+    """[{asilTalihliAdedi, marka, model, cinsi}, ...] -> '1 Maserati Grecale, 35 Apple iPhone…'"""
+    if not isinstance(ikramiyeler, list):
+        return None
+    parcalar = []
+    for i in ikramiyeler:
+        if not isinstance(i, dict):
+            continue
+        ad = bosluk(" ".join(str(i.get(k) or "") for k in ("marka", "model"))) or bosluk(str(i.get("cinsi") or ""))
+        if not ad:
+            continue
+        adet = i.get("asilTalihliAdedi")
+        parcalar.append(f"{adet} {ad}" if adet else ad)
+    if not parcalar:
+        return None
+    metin = ", ".join(parcalar[:3])
+    if len(parcalar) > 3:
+        metin += f" +{len(parcalar) - 3} ödül"
+    return metin[:120]
 
 
 def kaynak_kampanyahavuzu(durum, gorulen):
@@ -424,7 +456,27 @@ def yukle_gorulen():
         g = {}
     g.setdefault("ogeler", {})
     g.setdefault("ilk_calisma", {})
+    # eski surumde cekilisevi oduline yanlislikla numara yazilmisti: detayi yeniden alinsin
+    for o in g["ogeler"].values():
+        if o.get("kaynak") == "cekilisevi" and str(o.get("odul", "")).isdigit():
+            o.pop("odul")
+            o["detay"] = False
     return g
+
+
+ONCELIK = {"kampanyahavuzu": 0, "cekilisevi": 1, "kimkazandi": 2, "markampanya": 3}
+
+
+def kopyalari_isaretle(ogeler):
+    """Her calismada bastan: farkli sitelerdeki ayni cekilisten yalnizca en zengin
+    kaynaktaki kalir, digerleri kopya=True olur. cekilisevi'nin ilk calisma
+    kayitlari (taban) kimseyi gizlemez."""
+    sinir = (BUGUN - timedelta(days=60)).isoformat()
+    temsilci = []
+    for o in sorted(ogeler, key=lambda o: (ONCELIK.get(o.get("kaynak"), 9), o.get("ilk_gorulme", ""))):
+        o["kopya"] = o.get("ilk_gorulme", "") >= sinir and any(ayni_mi(o, t) for t in temsilci)
+        if not o["kopya"] and not o.get("taban") and o.get("ilk_gorulme", "") >= sinir:
+            temsilci.append(o)
 
 
 def yukle_gizle():
@@ -464,7 +516,7 @@ def main(kaynaklar=KAYNAKLAR):
             continue
 
         ilk = ad not in gorulen["ilk_calisma"]
-        yeni_say = 0
+
         for o in ogeler:
             eski = gorulen["ogeler"].get(o["uid"])
             if eski:
@@ -476,22 +528,10 @@ def main(kaynaklar=KAYNAKLAR):
                 continue
             o["ilk_gorulme"] = BUGUN.isoformat()
             o["son_gorulme"] = BUGUN.isoformat()
-            o["gizli"] = gizli_mi(o, gizle)
-            # baska siteden ayni cekilis daha once geldiyse yeni sayma
-            kopya = any(
-                ayni_mi(o, e) and e["uid"] != o["uid"]
-                for e in gorulen["ogeler"].values()
-                if e.get("ilk_gorulme", "") >= (BUGUN - timedelta(days=60)).isoformat()
-            )
-            o["kopya"] = kopya
             # cekilisevi ilk calismada tum aktif listeyi (~80) "yeni" saymasin
             o["taban"] = ilk and ad == "cekilisevi"
             gorulen["ogeler"][o["uid"]] = o
-            if not (o["gizli"] or kopya or o["taban"]):
-                bugun_yeni.append(o)
-                yeni_say += 1
         gorulen["ilk_calisma"][ad] = gorulen["ilk_calisma"].get(ad) or BUGUN.isoformat()
-        durum["yeni"] = yeni_say
         if ilk and ad == "cekilisevi":
             durum["not"] = "ilk çalışma: aktif liste kaydedildi, yarından itibaren yeniler gelir"
         durumlar[ad] = durum
@@ -505,27 +545,24 @@ def main(kaynaklar=KAYNAKLAR):
     gorulen["ogeler"] = {k: v for k, v in gorulen["ogeler"].items() if v.get("son_gorulme", "9") >= sinir}
 
     tum = list(gorulen["ogeler"].values())
+    kopyalari_isaretle(tum)
+
+    def gosterilir(o):
+        return not (o.get("gizli") or o.get("kopya") or o.get("taban"))
+
+    sira = lambda o: ONCELIK.get(o.get("kaynak"), 9)  # noqa: E731
+    bugun_yeni = sorted([o for o in tum if o.get("ilk_gorulme") == BUGUN.isoformat() and gosterilir(o)], key=sira)
+    for ad, d in durumlar.items():
+        if d.get("durum") == "ok":
+            d["yeni"] = sum(1 for o in bugun_yeni if o["kaynak"] == ad)
     hafta_sinir = (BUGUN - timedelta(days=6)).isoformat()
-    hafta_yeni = [o for o in tum if o.get("ilk_gorulme", "") >= hafta_sinir
-                  and not (o.get("gizli") or o.get("kopya") or o.get("taban"))]
-    # detayli kaynaklar once gelsin; markampanya kopyalari sonra elenir
-    hafta_yeni.sort(key=lambda o: (o.get("kaynak") == "markampanya", o.get("ilk_gorulme", "")))
-    tekil = []
-    for o in hafta_yeni:
-        if not any(ayni_mi(o, t) for t in tekil):
-            tekil.append(o)
-    hafta_yeni = sorted(tekil, key=lambda o: o.get("ilk_gorulme", ""), reverse=True)
-    # ayni calismada birden cok siteden gelen kopyalari bugunun listesinden de ayikla
-    bugun_tekil = []
-    for o in sorted(bugun_yeni, key=lambda o: o.get("kaynak") == "markampanya"):
-        if not any(ayni_mi(o, t) for t in bugun_tekil):
-            bugun_tekil.append(o)
-    bugun_yeni = bugun_tekil
+    hafta_yeni = [o for o in tum if o.get("ilk_gorulme", "") >= hafta_sinir and gosterilir(o)]
+    hafta_yeni.sort(key=lambda o: (o.get("ilk_gorulme", ""), -sira(o)), reverse=True)
 
     son_gun = []
-    for o in tum:
+    for o in sorted(tum, key=sira):
         t = o.get("son_katilim")
-        if not t or o.get("gizli"):
+        if not t or o.get("gizli") or o.get("kopya"):
             continue
         if 0 <= gun_farki(t) <= 7 and not any(ayni_mi(o, s) for s in son_gun):
             son_gun.append(o)
