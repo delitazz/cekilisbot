@@ -1,0 +1,5 @@
+# Bu kelimeleri başlığında ya da linkinde taşıyan çekilişler rapora girmez.
+# Her satıra bir kelime. Büyük/küçük harf ve Türkçe harf farkı önemsiz.
+Dolap
+YaFi
+Instagram
