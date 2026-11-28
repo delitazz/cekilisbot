@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-28T04:44+03:00",
+ "guncellendi": "2026-11-28T04:53+03:00",
  "bugun_yeni": [],
  "hafta_yeni": [
   {
@@ -112,12 +112,6 @@
    "ilk_gorulme": "2026-11-28"
   },
   {
-   "baslik": "Komagene Gene Gelsin Çekilişi 2026",
-   "link": "https://www.markampanya.com/komagene-gene-gelsin-cekilisi-2026/29288/",
-   "kaynak": "markampanya",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
    "baslik": "Migros SMA Gerber Çekilişi 2026",
    "link": "https://www.markampanya.com/migros-sma-gerber-cekilisi-2026/29322/",
    "kaynak": "markampanya",
@@ -148,12 +142,6 @@
    "ilk_gorulme": "2026-11-28"
   },
   {
-   "baslik": "Eşarj PlayStation 5 Ve iPhone 18 Pro Max Çekilişi 2026",
-   "link": "https://www.markampanya.com/esarj-playstation5-iphone18-cekilisi/29496/",
-   "kaynak": "markampanya",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
    "baslik": "LCW Kids Çekilişi 2027",
    "link": "https://www.markampanya.com/lcw-kids-cekilisi-2027/29635/",
    "kaynak": "markampanya",
@@ -161,6 +149,17 @@
   }
  ],
  "son_7_gun": [
+  {
+   "baslik": "Eylül Çekiliş",
+   "odul": "1252",
+   "katilim": "her 1000 TL'ye hak",
+   "son_katilim": "2026-11-29",
+   "cekilis": "2026-12-02",
+   "ilan": "2026-12-04",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1844",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 1
+  },
   {
    "baslik": "Komagene 20. Yıl Çekilişi",
    "odul": "1 Kişiye iPhone 18 Pro 256 GB, 3 Kişiye Sony PlayStation 5 Digital E Chassis/Emae, 3 Kişiye Dyson Airwrap Ceramic Pink, ",
@@ -182,11 +181,118 @@
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd",
    "kaynak": "kampanyahavuzu",
    "kalan_gun": 2
+  },
+  {
+   "baslik": "Marshall ClubCard “USTA” Çekiliş Kampanyası",
+   "odul": "969",
+   "katilim": "ürün şifresi",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-07",
+   "ilan": "2026-12-09",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1503",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "Fibabanka Hediyematik",
+   "odul": "1372",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-08",
+   "ilan": "2026-12-10",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1920",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "Vodafone Net Ev İnterneti",
+   "odul": "1491",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-08",
+   "ilan": "2026-12-10",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2049",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "Pazarama Kasım WhatsApp Kampanyası",
+   "odul": "1549",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-17",
+   "ilan": "2026-12-23",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2112",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
   }
  ],
  "kaynaklar": {
   "cekilisevi": {
-   "durum": "hata: SSLError: HTTPSConnectionPool(host='siteapi.cekilisevi.gov.tr', port=443): Max retries exceeded with url: /Cekilis/Active?pageNumber=1&pageSize=100 (Caused by S"
+   "detay_alanlari": [
+    "asilAdet",
+    "asilSonBasvuruTarihi",
+    "baslik",
+    "cekilisAdresi",
+    "cekiliseKatilmaSekilVeSartlari",
+    "digerHususlar",
+    "duzenleyen",
+    "gazeteAdi",
+    "gazeteYayinTarihi",
+    "id",
+    "ikramiyeTeslimTarihi",
+    "ikramiyeler.0.asilTalihliAdedi",
+    "ikramiyeler.0.birimFiyat",
+    "ikramiyeler.0.cinsi",
+    "ikramiyeler.0.id",
+    "ikramiyeler.0.marka",
+    "ikramiyeler.0.model",
+    "ikramiyeler.0.paraBirimi",
+    "ikramiyeler.0.toplamDeger",
+    "ikramiyeler.0.yedekTalihliAdedi",
+    "ikramiyeler.1.asilTalihliAdedi",
+    "ikramiyeler.1.birimFiyat",
+    "ikramiyeler.1.cinsi",
+    "ikramiyeler.1.id",
+    "ikramiyeler.1.marka",
+    "ikramiyeler.1.model",
+    "ikramiyeler.1.paraBirimi",
+    "ikramiyeler.1.toplamDeger",
+    "ikramiyeler.1.yedekTalihliAdedi",
+    "ikramiyeler.10.asilTalihliAdedi",
+    "ikramiyeler.10.birimFiyat",
+    "ikramiyeler.10.cinsi",
+    "ikramiyeler.10.id",
+    "ikramiyeler.10.marka",
+    "ikramiyeler.10.model",
+    "ikramiyeler.10.paraBirimi",
+    "ikramiyeler.10.toplamDeger",
+    "ikramiyeler.10.yedekTalihliAdedi",
+    "ikramiyeler.11.asilTalihliAdedi",
+    "ikramiyeler.11.birimFiyat",
+    "ikramiyeler.11.cinsi",
+    "ikramiyeler.11.id",
+    "ikramiyeler.11.marka",
+    "ikramiyeler.11.model",
+    "ikramiyeler.11.paraBirimi",
+    "ikramiyeler.11.toplamDeger",
+    "ikramiyeler.11.yedekTalihliAdedi",
+    "ikramiyeler.12.asilTalihliAdedi",
+    "ikramiyeler.12.birimFiyat",
+    "ikramiyeler.12.cinsi",
+    "ikramiyeler.12.id",
+    "ikramiyeler.12.marka",
+    "ikramiyeler.12.model",
+    "ikramiyeler.12.paraBirimi",
+    "ikramiyeler.12.toplamDeger",
+    "ikramiyeler.12.yedekTalihliAdedi",
+    "ikramiyeler.13.asilTalihliAdedi",
+    "ikramiyeler.13.birimFiyat",
+    "ikramiyeler.13.cinsi",
+    "ikramiyeler.13.id"
+   ],
+   "durum": "ok",
+   "oge": 78,
+   "yeni": 0,
+   "not": "ilk çalışma: aktif liste kaydedildi, yarından itibaren yeniler gelir"
   },
   "kampanyahavuzu": {
    "durum": "ok",
@@ -194,10 +300,14 @@
    "yeni": 0
   },
   "kimkazandi": {
-   "durum": "hata: SSLError: HTTPSConnectionPool(host='www.kimkazandi.com', port=443): Max retries exceeded with url: /cekilisler/en-yeniler (Caused by SSLError(SSLCertVerificatio"
+   "durum": "ok",
+   "oge": 8,
+   "yeni": 0
   },
   "markampanya": {
-   "durum": "hata: ConnectTimeout: HTTPSConnectionPool(host='www.markampanya.com', port=443): Max retries exceeded with url: /kategori/cekilisler/feed/ (Caused by ConnectTimeoutError(<H"
+   "durum": "ok",
+   "oge": 10,
+   "yeni": 0
   }
  },
  "not": "Gizlenenler gizle.txt'den gelir. Farklı sitelerdeki aynı çekiliş bir kez gösterilir."
