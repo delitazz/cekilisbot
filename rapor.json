@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-28T04:58+03:00",
+ "guncellendi": "2026-11-28T18:05+03:00",
  "bugun_yeni": [
   {
    "baslik": "Chocolabs Hediye Çekilişi",
@@ -428,6 +428,39 @@
    "kalan_gun": 2
   },
   {
+   "baslik": "ANPA GROSS-BEYAZKAĞIT",
+   "odul": "2 TOGG 2026 MODEL",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-20",
+   "ilan": "2026-12-23",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1961",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "MİGROS NESTLE KİTKAT KAMPANYASI",
+   "odul": "3 Sony PlayStation 5 Slim Digital Edition 825 GB SSD Oyun Konsolu + 2. PS5 Kol + PS5 Şarj İstasyonu, 5 Apple Apple iPad ",
+   "katilim": "her 100 TL'ye hak",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-22",
+   "ilan": "2026-12-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1973",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "MİGROS DOĞANAY KAMPANYASI",
+   "odul": "5 Apple Apple iPhone 17 Pro Max 256 GB, 15 Apple Apple Airpods 4 - standart, 50 JBL JBL GO5, BLUETOOTH HOPARLÖR, IP67",
+   "katilim": "her 100 TL'ye hak",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-21",
+   "ilan": "2026-12-25",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1974",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
    "baslik": "Vodafone Net Ev İnterneti",
    "odul": "1 Samsung Galaxy A27 5G 6 GB 128 GB, 1 Apple 4K Wi‑Fi + Ethernet 128GB",
    "katilim": "ücretsiz",
@@ -435,6 +468,16 @@
    "cekilis": "2026-12-08",
    "ilan": "2026-12-10",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2049",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 2
+  },
+  {
+   "baslik": "GARANTİ BBVA YATIRIM KAMPANYASI",
+   "odul": "30 Apple AirPods 5 ve Kablosuz Şarj Kutusu",
+   "son_katilim": "2026-11-30",
+   "cekilis": "2026-12-21",
+   "ilan": "2026-12-25",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2085",
    "kaynak": "cekilisevi",
    "kalan_gun": 2
   },
@@ -489,7 +532,6 @@
     "kapsadigiYerler.9",
     "katilimSartlari",
     "mecralar.0",
-    "mecralar.1",
     "piyangoAmac",
     "resimler.0",
     "sonucTarih",
@@ -513,9 +555,7 @@
    "yeni": 5
   },
   "markampanya": {
-   "durum": "ok",
-   "oge": 10,
-   "yeni": 5
+   "durum": "hata: ConnectTimeout: HTTPSConnectionPool(host='www.markampanya.com', port=443): Max retries exceeded with url: /kategori/cekilisler/feed/ (Caused by ConnectTimeoutError(<H"
   }
  },
  "not": "Gizlenenler gizle.txt'den gelir. Farklı sitelerdeki aynı çekiliş bir kez gösterilir."
