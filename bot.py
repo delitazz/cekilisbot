@@ -55,10 +55,75 @@ OTURUM.headers.update({"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"})
 
 
 # ----------------------------------------------------------------- yardimcilar
+_EK_SERTIFIKA = {}  # alan adi -> ara sertifikalari eklenmis CA dosyasi
+
+
 def getir(url, **kw):
-    r = OTURUM.get(url, timeout=ZAMAN_ASIMI, **kw)
+    parca = requests.utils.urlparse(url)
+    host = parca.hostname
+    try:
+        r = OTURUM.get(url, timeout=ZAMAN_ASIMI, verify=_EK_SERTIFIKA.get(host, True), **kw)
+    except requests.exceptions.SSLError as e:
+        if host in _EK_SERTIFIKA or "CERTIFICATE_VERIFY_FAILED" not in str(e):
+            raise
+        # Bazi siteler ara sertifikayi gondermiyor (tarayicilar bunu kendisi tamamlar).
+        # Eksik ara sertifikayi sitenin kendi sertifikasindaki adresten indirip
+        # guvenilir kok listesine ekliyoruz. Dogrulama KAPATILMAZ.
+        _EK_SERTIFIKA[host] = ara_sertifika_paketi(host, parca.port or 443)
+        r = OTURUM.get(url, timeout=ZAMAN_ASIMI, verify=_EK_SERTIFIKA[host], **kw)
     r.raise_for_status()
     return r
+
+
+def ara_sertifika_paketi(host, port=443):
+    import socket
+    import ssl
+    import tempfile
+
+    import certifi
+    from cryptography import x509
+    from cryptography.hazmat.primitives.serialization import Encoding, pkcs7
+    from cryptography.x509.oid import AuthorityInformationAccessOID, ExtensionOID
+
+    # Yalnizca sunucunun kendi sertifikasini okumak icin (veri alisverisi yok)
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    with socket.create_connection((host, port), timeout=ZAMAN_ASIMI) as sock:
+        with ctx.wrap_socket(sock, server_hostname=host) as ssock:
+            der = ssock.getpeercert(binary_form=True)
+    sertifika = x509.load_der_x509_certificate(der)
+
+    eklenen = []
+    for _ in range(3):
+        try:
+            aia = sertifika.extensions.get_extension_for_oid(ExtensionOID.AUTHORITY_INFORMATION_ACCESS).value
+        except x509.ExtensionNotFound:
+            break
+        adresler = [a.access_location.value for a in aia if a.access_method == AuthorityInformationAccessOID.CA_ISSUERS]
+        if not adresler:
+            break
+        veri = OTURUM.get(adresler[0], timeout=ZAMAN_ASIMI).content
+        try:
+            ust = x509.load_der_x509_certificate(veri)
+        except ValueError:
+            try:
+                ust = x509.load_pem_x509_certificate(veri)
+            except ValueError:
+                ust = pkcs7.load_der_pkcs7_certificates(veri)[0]
+        if ust.issuer == ust.subject:
+            break  # kok sertifikaya ulasildi; koke ancak certifi listesindeyse guvenilir
+        eklenen.append(ust.public_bytes(Encoding.PEM).decode())
+        sertifika = ust
+    if not eklenen:
+        raise RuntimeError(f"{host}: sertifika dogrulanamadi ve eksik ara sertifika bulunamadi")
+
+    dosya = tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False)
+    dosya.write(Path(certifi.where()).read_text())
+    dosya.write("\n" + "\n".join(eklenen))
+    dosya.close()
+    print(f"[{host}] eksik ara sertifika tamamlandi ({len(eklenen)} adet)", file=sys.stderr)
+    return dosya.name
 
 
 def sade(metin):
@@ -119,15 +184,27 @@ def anahtar_kelimeler(baslik):
 
 
 def ayni_mi(a, b):
-    """Iki baslik ayni cekilisi mi anlatiyor? (farkli sitelerden gelen kopyalar)"""
-    ka, kb = anahtar_kelimeler(a), anahtar_kelimeler(b)
-    if not ka or not kb:
+    """Iki kayit ayni cekilisi mi anlatiyor? (farkli sitelerden gelen kopyalar)
+
+    Siteler ayni kampanyaya farkli adlar veriyor ("Komagene 20. Yil" /
+    "Komagene Gene Gelsin"). Kural: marka (ilk kelime) ayni olmali, sonra
+      - markampanya'nin tarihi olmadigi icin ayni marka yeterli,
+      - iki kaydin son katilim tarihi ayniysa ayni,
+      - yoksa basliklarin yarisi ortaksa ayni.
+    Ayni sitedeki iki kayit hicbir zaman birlestirilmez.
+    """
+    if a.get("kaynak") == b.get("kaynak"):
         return False
-    ilk_a = re.findall(r"[a-z0-9]+", sade(a))[:1]
-    ilk_b = re.findall(r"[a-z0-9]+", sade(b))[:1]
-    if ilk_a != ilk_b:
+    ilk_a = re.findall(r"[a-z0-9]+", sade(a.get("baslik")))[:1]
+    ilk_b = re.findall(r"[a-z0-9]+", sade(b.get("baslik")))[:1]
+    if not ilk_a or ilk_a != ilk_b:
         return False
-    return len(ka & kb) / len(ka | kb) >= 0.5
+    if "markampanya" in (a.get("kaynak"), b.get("kaynak")):
+        return True
+    if a.get("son_katilim") and a.get("son_katilim") == b.get("son_katilim"):
+        return True
+    ka, kb = anahtar_kelimeler(a.get("baslik")), anahtar_kelimeler(b.get("baslik"))
+    return bool(ka and kb) and len(ka & kb) / len(ka | kb) >= 0.5
 
 
 def gizli_mi(oge, gizle_listesi):
@@ -402,7 +479,7 @@ def main(kaynaklar=KAYNAKLAR):
             o["gizli"] = gizli_mi(o, gizle)
             # baska siteden ayni cekilis daha once geldiyse yeni sayma
             kopya = any(
-                ayni_mi(o["baslik"], e.get("baslik", "")) and e["uid"] != o["uid"]
+                ayni_mi(o, e) and e["uid"] != o["uid"]
                 for e in gorulen["ogeler"].values()
                 if e.get("ilk_gorulme", "") >= (BUGUN - timedelta(days=60)).isoformat()
             )
@@ -431,14 +508,26 @@ def main(kaynaklar=KAYNAKLAR):
     hafta_sinir = (BUGUN - timedelta(days=6)).isoformat()
     hafta_yeni = [o for o in tum if o.get("ilk_gorulme", "") >= hafta_sinir
                   and not (o.get("gizli") or o.get("kopya") or o.get("taban"))]
-    hafta_yeni.sort(key=lambda o: o.get("ilk_gorulme", ""), reverse=True)
+    # detayli kaynaklar once gelsin; markampanya kopyalari sonra elenir
+    hafta_yeni.sort(key=lambda o: (o.get("kaynak") == "markampanya", o.get("ilk_gorulme", "")))
+    tekil = []
+    for o in hafta_yeni:
+        if not any(ayni_mi(o, t) for t in tekil):
+            tekil.append(o)
+    hafta_yeni = sorted(tekil, key=lambda o: o.get("ilk_gorulme", ""), reverse=True)
+    # ayni calismada birden cok siteden gelen kopyalari bugunun listesinden de ayikla
+    bugun_tekil = []
+    for o in sorted(bugun_yeni, key=lambda o: o.get("kaynak") == "markampanya"):
+        if not any(ayni_mi(o, t) for t in bugun_tekil):
+            bugun_tekil.append(o)
+    bugun_yeni = bugun_tekil
 
     son_gun = []
     for o in tum:
         t = o.get("son_katilim")
         if not t or o.get("gizli"):
             continue
-        if 0 <= gun_farki(t) <= 7 and not any(ayni_mi(o["baslik"], s["baslik"]) for s in son_gun):
+        if 0 <= gun_farki(t) <= 7 and not any(ayni_mi(o, s) for s in son_gun):
             son_gun.append(o)
     son_gun.sort(key=lambda o: o["son_katilim"])
 
