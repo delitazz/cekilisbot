@@ -14,7 +14,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1161",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1161"
   },
@@ -30,7 +30,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1503",
    "odul": "1 Volkswagen 2026 Caddy Style 2.0 TDI 122 PS Life DSG, 9 iPhone 17 256 GB (Hat ve Kart Hariçtir), 39 Petrol Ofisi Türkiy",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1503"
@@ -38,24 +38,33 @@
   "cekilisevi:1659": {
    "baslik": "OKSIJEN DAYANIKLI TÜKETIM MALLARI ÇEKİLİŞ",
    "cekilis": "2026-12-25",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-29",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "her 00 TL'ye hak",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1659",
-   "son_gorulme": "2026-11-28",
+   "odul": "1 Citroen Ami Dark Side 2026",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1659"
   },
   "cekilisevi:1660": {
    "baslik": "Hacı Altınel - Altınel Akü Market",
    "cekilis": "2026-12-27",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-29",
    "ilk_gorulme": "2026-11-28",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1660",
-   "son_gorulme": "2026-11-28",
+   "odul": "20 ZLİN LULU ZLİN LULU",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-23",
    "taban": true,
    "uid": "cekilisevi:1660"
   },
@@ -67,7 +76,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1668",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1668"
   },
@@ -79,7 +88,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1684",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1684"
   },
@@ -91,7 +100,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1691",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1691"
   },
@@ -103,7 +112,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1719",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1719"
   },
@@ -115,7 +124,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1739",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1739"
   },
@@ -127,7 +136,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1784",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1784"
   },
@@ -139,7 +148,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1792",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1792"
   },
@@ -151,7 +160,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1810",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1810"
   },
@@ -163,7 +172,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1811",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1811"
   },
@@ -179,7 +188,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1844",
    "odul": "İhlara SF100 E-Trıcycl 2026, İhlara SF100 E-Trıcycl 2026, İhlara SF100 E-Trıcycl 2026 +12 ödül",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1844"
@@ -195,7 +204,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1850",
    "odul": "1 Volvo EX30 Ultra P4 Long Range, 2 Karea Fit, 10 Alba Fold F Premium +1 ödül",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-15",
    "taban": true,
    "uid": "cekilisevi:1850"
@@ -208,7 +217,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1855",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1855"
   },
@@ -220,7 +229,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1857",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1857"
   },
@@ -232,7 +241,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1867",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1867"
   },
@@ -244,7 +253,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1898",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1898"
   },
@@ -260,7 +269,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1900",
    "odul": "30 Air 11” M4 128 GB",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-15",
    "taban": true,
    "uid": "cekilisevi:1900"
@@ -277,7 +286,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1920",
    "odul": "4 Neo 8 GB 256 GB SSD, 4 5 1TB, 4 Neo 2 Fly More Combo (Rc-N3) +1 ödül",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1920"
@@ -294,7 +303,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1961",
    "odul": "2 TOGG 2026 MODEL",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1961"
@@ -311,7 +320,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1973",
    "odul": "3 Sony PlayStation 5 Slim Digital Edition 825 GB SSD Oyun Konsolu + 2. PS5 Kol + PS5 Şarj İstasyonu, 5 Apple Apple iPad ",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1973"
@@ -328,7 +337,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1974",
    "odul": "5 Apple Apple iPhone 17 Pro Max 256 GB, 15 Apple Apple Airpods 4 - standart, 50 JBL JBL GO5, BLUETOOTH HOPARLÖR, IP67",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:1974"
@@ -341,7 +350,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1977",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1977"
   },
@@ -353,7 +362,7 @@
    "kaynak": "cekilisevi",
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1982",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1982"
   },
@@ -365,19 +374,23 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1987",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:1987"
   },
   "cekilisevi:2000": {
    "baslik": "NEFESİM RESTORAN LİMİTED ŞİRKETİ",
    "cekilis": "2026-12-25",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-29",
    "ilk_gorulme": "2026-11-28",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2000",
-   "son_gorulme": "2026-11-28",
+   "odul": "1 YENİ CLİO EVOLUTİON PLUS TOE EDO 115 HP 2026 MODEL OTOMOBİL",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-20",
    "taban": true,
    "uid": "cekilisevi:2000"
   },
@@ -389,7 +402,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2002",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2002"
   },
@@ -405,7 +418,7 @@
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2003",
    "odul": "1 Maserati Grecale 1995cc, 300HP, 4 silindir, otomatik 8 ileri vites 2026 Model, 3 Alfa Romeo Tonale Diesel Ti 1.6 130 2",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2003"
@@ -418,7 +431,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2023",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2023"
   },
@@ -430,7 +443,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2031",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2031"
   },
@@ -446,7 +459,7 @@
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2046",
    "odul": "1 iPhone 18 Pro 256 GB Slver, 3 SONY PlayStation 5 Digital E Chassis/Emae, 3 DYSON Airwrap i.d.™ Ceramic Pink +4 ödül",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2046"
@@ -459,7 +472,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2048",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2048"
   },
@@ -475,7 +488,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2049",
    "odul": "1 Samsung Galaxy A27 5G 6 GB 128 GB, 1 Apple 4K Wi‑Fi + Ethernet 128GB",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2049"
@@ -488,7 +501,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2051",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2051"
   },
@@ -500,7 +513,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2054",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2054"
   },
@@ -512,7 +525,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2060",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2060"
   },
@@ -524,7 +537,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2070",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2070"
   },
@@ -539,7 +552,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2073",
    "odul": "1 Vespa Primavera 150 S 2026 Model, 1 Shark Glam 5 Başlıklı Düz,Dalgalı ve Bukleli Çok Amaçlı, 1 Nespresso Lattissima On",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2073"
@@ -555,7 +568,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2074",
    "odul": "1 Citroen Ami Sunrise 2026 Model, 1 Sony Playstation 5 Slim Digital Sürüm, 1 Philips EP5547/90 +1 ödül",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2074"
@@ -568,19 +581,24 @@
    "kaynak": "cekilisevi",
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2075",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2075"
   },
   "cekilisevi:2076": {
    "baslik": "MİDAS EU, BIST, US BORSA İŞLEM KAMPANYASI",
    "cekilis": "2026-12-25",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-30",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "ücretsiz",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2076",
-   "son_gorulme": "2026-11-28",
+   "odul": "3 Apple Apple iPhone 18 Pro 256 GB",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-06",
    "taban": true,
    "uid": "cekilisevi:2076"
   },
@@ -592,7 +610,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2078",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2078"
   },
@@ -604,7 +622,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2079",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2079"
   },
@@ -616,19 +634,24 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2083",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2083"
   },
   "cekilisevi:2084": {
    "baslik": "SALDOS KOZMETİK - L'OREAL TRENDYOL KAMPANYASI",
    "cekilis": "2026-12-24",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-30",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "her 1.000 TL'ye hak",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2084",
-   "son_gorulme": "2026-11-28",
+   "odul": "5 Apple iPhone 18 Pro 256 GB, 10 Dyson v12S slim, 50 L'Oreal Kit +3 ödül",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-02",
    "taban": true,
    "uid": "cekilisevi:2084"
   },
@@ -643,7 +666,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2085",
    "odul": "30 Apple AirPods 5 ve Kablosuz Şarj Kutusu",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2085"
@@ -656,7 +679,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2086",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2086"
   },
@@ -668,7 +691,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2108",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2108"
   },
@@ -684,7 +707,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2112",
    "odul": "1 SSA441J Presage Erkek Kol Saati, 1 A05 IPI 3 Milyon Atım Akıllı Cilt Tanıma Ultra Seri Atım IPI Cihazı, 1 TY6T90TR X-F",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": true,
    "uid": "cekilisevi:2112"
@@ -701,7 +724,7 @@
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2113",
    "odul": "2 18 Pro Max 256 GB GB Cep Telefonu, 2 Watch SE3, 3 Prix Silver Premium Yarış Bileti (1-3 Ekim) Tek Girişli Çift Kişilik",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-06",
    "taban": true,
    "uid": "cekilisevi:2113"
@@ -714,7 +737,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2122",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2122"
   },
@@ -726,7 +749,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2123",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2123"
   },
@@ -738,7 +761,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2130",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2130"
   },
@@ -750,7 +773,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2135",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2135"
   },
@@ -762,7 +785,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2137",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2137"
   },
@@ -774,7 +797,7 @@
    "kaynak": "cekilisevi",
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2144",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2144"
   },
@@ -786,7 +809,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2146",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2146"
   },
@@ -798,31 +821,41 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2150",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2150"
   },
   "cekilisevi:2151": {
    "baslik": "PİLOT GARAGE EKSPERTİZ KAMPANYASI",
    "cekilis": "2026-12-24",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-28",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "ücretsiz",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2151",
-   "son_gorulme": "2026-11-28",
+   "odul": "1 FIAT Grande Panda BEV 83 kW S1 Elektrikli 2026 Model Otomobil",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-10",
    "taban": true,
    "uid": "cekilisevi:2151"
   },
   "cekilisevi:2152": {
    "baslik": "PİLOT GARAGE INSTAGRAM KAMPANYASI",
    "cekilis": "2026-12-24",
+   "detay": true,
    "gizli": true,
+   "ilan": "2026-12-28",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "ücretsiz",
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2152",
-   "son_gorulme": "2026-11-28",
+   "odul": "1 FIAT Grande Panda BEV 83 kW S1 Elektrikli 2026 Model",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-10",
    "taban": true,
    "uid": "cekilisevi:2152"
   },
@@ -834,7 +867,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2155",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2155"
   },
@@ -846,7 +879,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2180",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2180"
   },
@@ -858,7 +891,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2182",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2182"
   },
@@ -870,7 +903,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2183",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2183"
   },
@@ -882,19 +915,24 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2184",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2184"
   },
   "cekilisevi:2188": {
    "baslik": "EŞARJ ÇEKİLİŞ 2",
    "cekilis": "2026-12-23",
+   "detay": true,
    "gizli": false,
+   "ilan": "2026-12-25",
    "ilk_gorulme": "2026-11-28",
+   "katilim": "her 350 TL'ye hak",
    "kaynak": "cekilisevi",
    "kopya": true,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2188",
-   "son_gorulme": "2026-11-28",
+   "odul": "2 İphone 18 Pro Max 256 GB(Hat ve Kart Hariçtir), 3 Sony Playstation 5 Slim Dualsense Bundle 1TB",
+   "son_gorulme": "2026-11-29",
+   "son_katilim": "2026-12-15",
    "taban": true,
    "uid": "cekilisevi:2188"
   },
@@ -906,7 +944,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2196",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2196"
   },
@@ -918,7 +956,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2197",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2197"
   },
@@ -930,7 +968,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2198",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2198"
   },
@@ -942,7 +980,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2199",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2199"
   },
@@ -954,7 +992,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2205",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2205"
   },
@@ -966,7 +1004,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2212",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2212"
   },
@@ -978,7 +1016,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2214",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2214"
   },
@@ -990,7 +1028,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2221",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2221"
   },
@@ -1002,7 +1040,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2255",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2255"
   },
@@ -1014,7 +1052,7 @@
    "kaynak": "cekilisevi",
    "kopya": false,
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2256",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": true,
    "uid": "cekilisevi:2256"
   },
@@ -1030,7 +1068,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/chocolabs-hediye-cekilisi-bc398f984d1d4165b22ad9451ed51d2a",
    "odul": "2 Kişiye iPhone 18 Pro Max 256 GB,2 Kişiye Sony Playstation 5 Pro Alpha Oyun Konsolu, 2 Kişiye Thermomix TM7, 2 kişiye M",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-01-31",
    "taban": false,
    "uid": "kampanyahavuzu:chocolabs-hediye-cekilisi-bc398f984d1d4165b22ad9451ed51d2a"
@@ -1047,7 +1085,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/esarj-iphone-cekilisi-15e9476393e043188ba405564d8668ba",
    "odul": "2 Kişiye iPhone 18 Pro Max 256 GB,3 Kişiye Sony Playstation 5 Slim Oyun Konsolu Dualsense Bundle 1TB",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-15",
    "taban": false,
    "uid": "kampanyahavuzu:esarj-iphone-cekilisi-15e9476393e043188ba405564d8668ba"
@@ -1064,7 +1102,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/flo-togg-cekilisi-4795b0f3d3f74c10a32f2c32c1b3f55d",
    "odul": "3 Kişiye TOGG T10X V1 RWD Uzun Menzil Teknoloji ve Konfor Paketi 19 inç Jant otomobil, 30 Kişiye Apple iPhone 18 Pro 256",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kampanyahavuzu:flo-togg-cekilisi-4795b0f3d3f74c10a32f2c32c1b3f55d"
@@ -1081,7 +1119,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/garanti-bankasi-yeni-yil-cekilisi-e099b1d4ad224e2981d7ed7f34723185",
    "odul": "1 Kişiye Mercedes-Benz CLA 220 4Matic AMG (Benzinli) 2026 Model Otomobil,1 Kişiye BMW CE 04 Avantgarde 2026 Model Motosi",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kampanyahavuzu:garanti-bankasi-yeni-yil-cekilisi-e099b1d4ad224e2981d7ed7f34723185"
@@ -1098,7 +1136,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/kent-meydani-avm-audi-q3-cekilisi-30ab030f0d474fd8ae6de3a525b410e6",
    "odul": "1 Kişiye Audi Q3 SUV TFSI 110 kW S tronic 2026 model otomobil",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-03-01",
    "taban": false,
    "uid": "kampanyahavuzu:kent-meydani-avm-audi-q3-cekilisi-30ab030f0d474fd8ae6de3a525b410e6"
@@ -1115,7 +1153,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/komagene-20-yil-cekilisi-9e79c007ac384e3d8fc0087a60bcc8fd",
    "odul": "1 Kişiye iPhone 18 Pro 256 GB, 3 Kişiye Sony PlayStation 5 Digital E Chassis/Emae, 3 Kişiye Dyson Airwrap Ceramic Pink, ",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": false,
    "uid": "kampanyahavuzu:komagene-20-yil-cekilisi-9e79c007ac384e3d8fc0087a60bcc8fd"
@@ -1132,7 +1170,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/lila-kozmetik-mercedes-cekilisi-218e91e4fed64cc7a43542b807f49532",
    "odul": "1 Kişiye Mercedes-Benz GLB 220 4MATIC AMG 2026 Model Otomobil",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-05-19",
    "taban": false,
    "uid": "kampanyahavuzu:lila-kozmetik-mercedes-cekilisi-218e91e4fed64cc7a43542b807f49532"
@@ -1149,7 +1187,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/obilet-15-yil-cekilisi-44529d9dd6614da797ea0dd65b35f5b9",
    "odul": "1 Kişiye Jeep Avenger e-Hybrit 2026 Model Otomobil, 15 Kişiye İphone 17 256GB, 15 Kişiye SONY Playstation 5 Digital E Ch",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kampanyahavuzu:obilet-15-yil-cekilisi-44529d9dd6614da797ea0dd65b35f5b9"
@@ -1166,7 +1204,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/qnb-iphone-duo-cekilisi-c3aa59deb89048b8b50e91f5a6864c93",
    "odul": "10 Kişiye iPhone Duo (256 GB) cep telefonu",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kampanyahavuzu:qnb-iphone-duo-cekilisi-c3aa59deb89048b8b50e91f5a6864c93"
@@ -1183,7 +1221,7 @@
    "kopya": false,
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd",
    "odul": "1 Kişiye Maserati Grecale 2026 Model Otomobil, 3 Kişiye Alfa Romeo Tonale Diesel 2026 Model Otomobil, 35 Kişiye Iphone 1",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": false,
    "uid": "kampanyahavuzu:yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd"
@@ -1200,7 +1238,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/agesa-mobil-cekilisi-aralik-2026",
    "odul": "toplam 317.495 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kimkazandi:agesa-mobil-cekilisi-aralik-2026"
@@ -1217,7 +1255,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/akbank-axess-cekilisi-ocak-2027",
    "odul": "toplam 1.749.000 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-01-17",
    "taban": false,
    "uid": "kimkazandi:akbank-axess-cekilisi-ocak-2027"
@@ -1234,7 +1272,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/akbank-juzdan-cekilisi-ocak-2027",
    "odul": "toplam 2.683.800 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-01-17",
    "taban": false,
    "uid": "kimkazandi:akbank-juzdan-cekilisi-ocak-2027"
@@ -1251,7 +1289,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/akbank-wings-cekilisi-ocak-2027",
    "odul": "toplam 2.683.800 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-01-17",
    "taban": false,
    "uid": "kimkazandi:akbank-wings-cekilisi-ocak-2027"
@@ -1268,7 +1306,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/denizbank-mobildeniz-cekilisi-ocak-2027",
    "odul": "toplam 879.985 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2027-01-03",
    "taban": false,
    "uid": "kimkazandi:denizbank-mobildeniz-cekilisi-ocak-2027"
@@ -1285,7 +1323,7 @@
    "kopya": true,
    "link": "https://www.kimkazandi.com/kampanya/obilet-jeep-cekilisi",
    "odul": "toplam 6.068.970 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-12-31",
    "taban": false,
    "uid": "kimkazandi:obilet-jeep-cekilisi"
@@ -1302,7 +1340,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/trendyol-instagram-cekilisi-kasim-2026",
    "odul": "toplam 762.143 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": false,
    "uid": "kimkazandi:trendyol-instagram-cekilisi-kasim-2026"
@@ -1319,7 +1357,7 @@
    "kopya": false,
    "link": "https://www.kimkazandi.com/kampanya/trendyolmilla-instagram-cekilisi-kasim-2026",
    "odul": "toplam 419.490 ₺",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "son_katilim": "2026-11-30",
    "taban": false,
    "uid": "kimkazandi:trendyolmilla-instagram-cekilisi-kasim-2026"
@@ -1333,7 +1371,7 @@
    "kaynak": "markampanya",
    "kopya": true,
    "link": "https://www.markampanya.com/komagene-gene-gelsin-cekilisi-2026/29288/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29288",
    "yayin": "2026-10-17"
@@ -1347,7 +1385,7 @@
    "kaynak": "markampanya",
    "kopya": false,
    "link": "https://www.markampanya.com/migros-sma-gerber-cekilisi-2026/29322/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29322",
    "yayin": "2026-10-23"
@@ -1361,7 +1399,7 @@
    "kaynak": "markampanya",
    "kopya": false,
    "link": "https://www.markampanya.com/avrasya-tuneli-10-yil-cekilisi-2026/29323/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29323",
    "yayin": "2026-10-23"
@@ -1375,7 +1413,7 @@
    "kaynak": "markampanya",
    "kopya": true,
    "link": "https://www.markampanya.com/akbank-sehre-donus-cekilisi-2026/29378/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29378",
    "yayin": "2026-10-25"
@@ -1389,7 +1427,7 @@
    "kaynak": "markampanya",
    "kopya": false,
    "link": "https://www.markampanya.com/turk-telekom-prime-sosyal-medya-cekilisi-2026/29455/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29455",
    "yayin": "2026-11-06"
@@ -1403,7 +1441,7 @@
    "kaynak": "markampanya",
    "kopya": false,
    "link": "https://www.markampanya.com/keskinoglu-buyuk-yumurta-cekilisi-2027/29456/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29456",
    "yayin": "2026-11-06"
@@ -1417,7 +1455,7 @@
    "kaynak": "markampanya",
    "kopya": true,
    "link": "https://www.markampanya.com/flo-togg-cekilisi-2027/29493/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29493",
    "yayin": "2026-11-08"
@@ -1431,7 +1469,7 @@
    "kaynak": "markampanya",
    "kopya": true,
    "link": "https://www.markampanya.com/esarj-playstation5-iphone18-cekilisi/29496/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29496",
    "yayin": "2026-11-09"
@@ -1445,7 +1483,7 @@
    "kaynak": "markampanya",
    "kopya": true,
    "link": "https://www.markampanya.com/qnb-mobil-iphone-duo-cekilisi-2027/29575/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29575",
    "yayin": "2026-11-19"
@@ -1459,7 +1497,7 @@
    "kaynak": "markampanya",
    "kopya": false,
    "link": "https://www.markampanya.com/lcw-kids-cekilisi-2027/29635/",
-   "son_gorulme": "2026-11-28",
+   "son_gorulme": "2026-11-29",
    "taban": false,
    "uid": "markampanya:29635",
    "yayin": "2026-11-25"
