@@ -1,7 +1,48 @@
 {
- "guncellendi": "2026-11-29T18:06+03:00",
- "bugun_yeni": [],
+ "guncellendi": "2026-11-30T21:26+03:00",
+ "bugun_yeni": [
+  {
+   "baslik": "DenizBank MobilDeniz Çekilişi",
+   "odul": "5 Kişiye iPhone 18 Pro 256 GB, 5 Kişiye Apple Watch Serie 12 GPS 42mm, 5 Kişiye Airpods 5",
+   "son_katilim": "2027-01-03",
+   "cekilis": "2027-01-21",
+   "ilan": "2027-01-26",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/denizbank-mobildeniz-cekilisi-c8749c3818f04404bc8fdbc7a7cb531e",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "NİĞDE TEMA PARK AVM ÇEKİLİŞİ",
+   "odul": "1 KİA Sportage Live 1.6L TGDI 2026",
+   "katilim": "her 1.500 TL'ye hak",
+   "son_katilim": "2027-03-07",
+   "cekilis": "2027-03-22",
+   "ilan": "2027-03-24",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2133",
+   "kaynak": "cekilisevi"
+  }
+ ],
  "hafta_yeni": [
+  {
+   "baslik": "DenizBank MobilDeniz Çekilişi",
+   "odul": "5 Kişiye iPhone 18 Pro 256 GB, 5 Kişiye Apple Watch Serie 12 GPS 42mm, 5 Kişiye Airpods 5",
+   "son_katilim": "2027-01-03",
+   "cekilis": "2027-01-21",
+   "ilan": "2027-01-26",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/denizbank-mobildeniz-cekilisi-c8749c3818f04404bc8fdbc7a7cb531e",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-11-30"
+  },
+  {
+   "baslik": "NİĞDE TEMA PARK AVM ÇEKİLİŞİ",
+   "odul": "1 KİA Sportage Live 1.6L TGDI 2026",
+   "katilim": "her 1.500 TL'ye hak",
+   "son_katilim": "2027-03-07",
+   "cekilis": "2027-03-22",
+   "ilan": "2027-03-24",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2133",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-11-30"
+  },
   {
    "baslik": "Chocolabs Hediye Çekilişi",
    "odul": "2 Kişiye iPhone 18 Pro Max 256 GB,2 Kişiye Sony Playstation 5 Pro Alpha Oyun Konsolu, 2 Kişiye Thermomix TM7, 2 kişiye M",
@@ -156,17 +197,6 @@
    "ilk_gorulme": "2026-11-28"
   },
   {
-   "baslik": "DenizBank Mobildeniz Çekilişi Ocak 2027",
-   "odul": "toplam 879.985 ₺",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-03",
-   "cekilis": "2027-01-21",
-   "ilan": "2027-01-26",
-   "link": "https://www.kimkazandi.com/kampanya/denizbank-mobildeniz-cekilisi-ocak-2027",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
    "baslik": "Migros SMA Gerber Çekilişi 2026",
    "link": "https://www.markampanya.com/migros-sma-gerber-cekilisi-2026/29322/",
    "kaynak": "markampanya",
@@ -199,17 +229,6 @@
  ],
  "son_7_gun": [
   {
-   "baslik": "Eylül Çekiliş",
-   "odul": "İhlara SF100 E-Trıcycl 2026, İhlara SF100 E-Trıcycl 2026, İhlara SF100 E-Trıcycl 2026 +12 ödül",
-   "katilim": "her 1000 TL'ye hak",
-   "son_katilim": "2026-11-29",
-   "cekilis": "2026-12-02",
-   "ilan": "2026-12-04",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1844",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
    "baslik": "Komagene 20. Yıl Çekilişi",
    "odul": "1 Kişiye iPhone 18 Pro 256 GB, 3 Kişiye Sony PlayStation 5 Digital E Chassis/Emae, 3 Kişiye Dyson Airwrap Ceramic Pink, ",
    "katilim": "her 200 TL'ye hak",
@@ -218,7 +237,7 @@
    "ilan": "2026-12-11",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/komagene-20-yil-cekilisi-9e79c007ac384e3d8fc0087a60bcc8fd",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Yapı Kredi World 35. Yıl Çekilişi",
@@ -229,7 +248,7 @@
    "ilan": "2026-12-22",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Marshall ClubCard “USTA” Çekiliş Kampanyası",
@@ -240,7 +259,7 @@
    "ilan": "2026-12-09",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1503",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "OKSIJEN DAYANIKLI TÜKETIM MALLARI ÇEKİLİŞ",
@@ -251,7 +270,7 @@
    "ilan": "2026-12-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1659",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Fibabanka Hediyematik",
@@ -261,7 +280,7 @@
    "ilan": "2026-12-10",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1920",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "ANPA GROSS-BEYAZKAĞIT",
@@ -272,7 +291,7 @@
    "ilan": "2026-12-23",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1961",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "MİGROS NESTLE KİTKAT KAMPANYASI",
@@ -283,7 +302,7 @@
    "ilan": "2026-12-28",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1973",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "MİGROS DOĞANAY KAMPANYASI",
@@ -294,7 +313,7 @@
    "ilan": "2026-12-25",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1974",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Vodafone Net Ev İnterneti",
@@ -305,7 +324,7 @@
    "ilan": "2026-12-10",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2049",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "GARANTİ BBVA YATIRIM KAMPANYASI",
@@ -315,7 +334,7 @@
    "ilan": "2026-12-25",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2085",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Pazarama Kasım WhatsApp Kampanyası",
@@ -325,7 +344,7 @@
    "ilan": "2026-12-23",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2112",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "SALDOS KOZMETİK - L'OREAL TRENDYOL KAMPANYASI",
@@ -336,7 +355,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2084",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "MİDAS EU, BIST, US BORSA İŞLEM KAMPANYASI",
@@ -347,7 +366,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2076",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   },
   {
    "baslik": "Castrol",
@@ -357,7 +376,7 @@
    "ilan": "2026-12-17",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2113",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   }
  ],
  "kaynaklar": {
@@ -400,6 +419,7 @@
     "kapsadigiYerler.9",
     "katilimSartlari",
     "mecralar.0",
+    "mecralar.1",
     "piyangoAmac",
     "resimler.0",
     "sonucTarih",
@@ -409,13 +429,13 @@
     "yuruten"
    ],
    "durum": "ok",
-   "oge": 78,
-   "yeni": 0
+   "oge": 76,
+   "yeni": 1
   },
   "kampanyahavuzu": {
    "durum": "ok",
    "oge": 10,
-   "yeni": 0
+   "yeni": 1
   },
   "kimkazandi": {
    "durum": "ok",
