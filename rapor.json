@@ -1,27 +1,282 @@
 {
- "guncellendi": "2026-11-30T21:26+03:00",
+ "guncellendi": "2026-12-02T04:17+03:00",
  "bugun_yeni": [
   {
-   "baslik": "DenizBank MobilDeniz Çekilişi",
-   "odul": "5 Kişiye iPhone 18 Pro 256 GB, 5 Kişiye Apple Watch Serie 12 GPS 42mm, 5 Kişiye Airpods 5",
-   "son_katilim": "2027-01-03",
-   "cekilis": "2027-01-21",
-   "ilan": "2027-01-26",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/denizbank-mobildeniz-cekilisi-c8749c3818f04404bc8fdbc7a7cb531e",
+   "baslik": "Akbank Mobil Çekilişi",
+   "odul": "3 Kişiye iPhone Duo 512 GB cep telefonu,10 Kişiye iPhone 16 256 GB cep telefonu,10 Kişiye Sony PlayStation 5 825 GB SSD,",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-28",
+   "ilan": "2026-12-30",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-mobil-cekilisi-7893b775ebc64ea38e40f8b55e501b32",
    "kaynak": "kampanyahavuzu"
   },
   {
-   "baslik": "NİĞDE TEMA PARK AVM ÇEKİLİŞİ",
-   "odul": "1 KİA Sportage Live 1.6L TGDI 2026",
-   "katilim": "her 1.500 TL'ye hak",
-   "son_katilim": "2027-03-07",
-   "cekilis": "2027-03-22",
-   "ilan": "2027-03-24",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2133",
+   "baslik": "Akbank Axess iPhone Çekilişi",
+   "odul": "10 Kişiye iPhone 18 Pro Max 256 GB Cep Telefonu",
+   "katilim": "her 250 TL'ye hak",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-axess-iphone-cekilisi-0883abcb5a62494cafb6c9295c8f5df2",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Akbank Wings iPhone Duo Çekilişi",
+   "odul": "10 Kişiye iPhone Duo 256 GB Cep Telefonu",
+   "katilim": "her 250 TL'ye hak",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-wings-iphone-duo-cekilisi-7f7924b60e104bf3b6b3ab5bf23fa6c5",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Akbank Juzdan iPhone Duo Çekilişi",
+   "odul": "10 Kişiye iPhone Duo 256 GB cep telefonu",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-juzdan-iphone-duo-cekilisi-728d8117f7f8427f85f71f8e12fdc338",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Isparta Meydan Avm BMW Çekilişi",
+   "odul": "1 Kişiye BMW İX1 2026 Model Otomobil4 Kişiye 100.000 TL değerinde Media Markt Hediye Kartı,2 Kişiye 100.000 TL değerinde",
+   "katilim": "her 3.000 TL'ye hak",
+   "son_katilim": "2027-05-18",
+   "cekilis": "2027-05-22",
+   "ilan": "2027-05-24",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/isparta-meydan-avm-bmw-cekilisi-030f63a061734546b89332de09610fc7",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "COCA-COLA DOYURAN MENÜ",
+   "odul": "3 12.04.2027-21.04.2027 tarihleri arasında talihlinin seçeceği 2 gece konaklama *2 gece 3 gün 2 yetişkin+2 çocuk (11 yaş",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-11",
+   "ilan": "2027-01-15",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2259",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Tazedirekt Aralık Çekilişi",
+   "odul": "5 Nespresso Creatista Plus, 15 Nespresso Essenza Mini Matte Cream C",
+   "katilim": "her 2.000 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-13",
+   "ilan": "2027-01-15",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2252",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Fibabanka Hediyematik Yılbaşı Kampanyası",
+   "odul": "5 Iphone 18 Pro 256 GB Cep Telefonu",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2297",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "MİDAS KRİPTO KAMPANYASI",
+   "odul": "3 Apple Apple Hediye Seti (Apple iPhone 18 Pro 256 GB (birim değeri: ₺137.999,00 ) MacBook Air 13 inç M5 çip 512 GB (bir",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-30",
+   "cekilis": "2027-01-21",
+   "ilan": "2027-01-27",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2254",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "GARANTİ BBVA KRİPTO KAMPANYASI",
+   "odul": "5 Apple iPhone 18 Pro Max 256 GB, 5 Apple 13 inç Apple iPad Air Wi-Fi 128 GB, 5 Apple MacBook Neo - 256 GB Magic Keyboar",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-25",
+   "ilan": "2027-01-29",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2088",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "GARANTİ BONUSFLAŞ 2027",
+   "odul": "1 Togg Togg T10F V2 RWD Uzun Menzil (Kış Paketi, Akıllı Destek Paketi, Meridian Premium Ses Sistemi ve Panoramik Cam Tav",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-02-11",
+   "ilan": "2027-02-17",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2301",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "VİALAND AVM",
+   "odul": "1 Apple iPhone, 1 Apple iPhone, 1 Sony Playstation 5",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-02-28",
+   "cekilis": "2027-03-15",
+   "ilan": "2027-03-19",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2270",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Artrium AVM",
+   "odul": "1 Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 S26 256GB Cep Telefonu, 1 S25 FE 256 Cep Telefonu +7 ödül",
+   "katilim": "her 500 TL'ye hak",
+   "son_katilim": "2027-05-23",
+   "cekilis": "2027-06-02",
+   "ilan": "2027-06-04",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2223",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Continental ONEO",
+   "cekilis": "2027-06-07",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1899",
    "kaynak": "cekilisevi"
   }
  ],
  "hafta_yeni": [
+  {
+   "baslik": "Akbank Mobil Çekilişi",
+   "odul": "3 Kişiye iPhone Duo 512 GB cep telefonu,10 Kişiye iPhone 16 256 GB cep telefonu,10 Kişiye Sony PlayStation 5 825 GB SSD,",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-28",
+   "ilan": "2026-12-30",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-mobil-cekilisi-7893b775ebc64ea38e40f8b55e501b32",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Akbank Axess iPhone Çekilişi",
+   "odul": "10 Kişiye iPhone 18 Pro Max 256 GB Cep Telefonu",
+   "katilim": "her 250 TL'ye hak",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-axess-iphone-cekilisi-0883abcb5a62494cafb6c9295c8f5df2",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Akbank Wings iPhone Duo Çekilişi",
+   "odul": "10 Kişiye iPhone Duo 256 GB Cep Telefonu",
+   "katilim": "her 250 TL'ye hak",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-wings-iphone-duo-cekilisi-7f7924b60e104bf3b6b3ab5bf23fa6c5",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Akbank Juzdan iPhone Duo Çekilişi",
+   "odul": "10 Kişiye iPhone Duo 256 GB cep telefonu",
+   "son_katilim": "2027-01-17",
+   "cekilis": "2027-01-26",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-juzdan-iphone-duo-cekilisi-728d8117f7f8427f85f71f8e12fdc338",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Isparta Meydan Avm BMW Çekilişi",
+   "odul": "1 Kişiye BMW İX1 2026 Model Otomobil4 Kişiye 100.000 TL değerinde Media Markt Hediye Kartı,2 Kişiye 100.000 TL değerinde",
+   "katilim": "her 3.000 TL'ye hak",
+   "son_katilim": "2027-05-18",
+   "cekilis": "2027-05-22",
+   "ilan": "2027-05-24",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/isparta-meydan-avm-bmw-cekilisi-030f63a061734546b89332de09610fc7",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "COCA-COLA DOYURAN MENÜ",
+   "odul": "3 12.04.2027-21.04.2027 tarihleri arasında talihlinin seçeceği 2 gece konaklama *2 gece 3 gün 2 yetişkin+2 çocuk (11 yaş",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-11",
+   "ilan": "2027-01-15",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2259",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Tazedirekt Aralık Çekilişi",
+   "odul": "5 Nespresso Creatista Plus, 15 Nespresso Essenza Mini Matte Cream C",
+   "katilim": "her 2.000 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-13",
+   "ilan": "2027-01-15",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2252",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Fibabanka Hediyematik Yılbaşı Kampanyası",
+   "odul": "5 Iphone 18 Pro 256 GB Cep Telefonu",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2297",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "MİDAS KRİPTO KAMPANYASI",
+   "odul": "3 Apple Apple Hediye Seti (Apple iPhone 18 Pro 256 GB (birim değeri: ₺137.999,00 ) MacBook Air 13 inç M5 çip 512 GB (bir",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-30",
+   "cekilis": "2027-01-21",
+   "ilan": "2027-01-27",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2254",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "GARANTİ BBVA KRİPTO KAMPANYASI",
+   "odul": "5 Apple iPhone 18 Pro Max 256 GB, 5 Apple 13 inç Apple iPad Air Wi-Fi 128 GB, 5 Apple MacBook Neo - 256 GB Magic Keyboar",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-25",
+   "ilan": "2027-01-29",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2088",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "GARANTİ BONUSFLAŞ 2027",
+   "odul": "1 Togg Togg T10F V2 RWD Uzun Menzil (Kış Paketi, Akıllı Destek Paketi, Meridian Premium Ses Sistemi ve Panoramik Cam Tav",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-02-11",
+   "ilan": "2027-02-17",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2301",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "VİALAND AVM",
+   "odul": "1 Apple iPhone, 1 Apple iPhone, 1 Sony Playstation 5",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-02-28",
+   "cekilis": "2027-03-15",
+   "ilan": "2027-03-19",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2270",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Artrium AVM",
+   "odul": "1 Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 S26 256GB Cep Telefonu, 1 S25 FE 256 Cep Telefonu +7 ödül",
+   "katilim": "her 500 TL'ye hak",
+   "son_katilim": "2027-05-23",
+   "cekilis": "2027-06-02",
+   "ilan": "2027-06-04",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2223",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
+  {
+   "baslik": "Continental ONEO",
+   "cekilis": "2027-06-07",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1899",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-02"
+  },
   {
    "baslik": "DenizBank MobilDeniz Çekilişi",
    "odul": "5 Kişiye iPhone 18 Pro 256 GB, 5 Kişiye Apple Watch Serie 12 GPS 42mm, 5 Kişiye Airpods 5",
@@ -164,39 +419,6 @@
    "ilk_gorulme": "2026-11-28"
   },
   {
-   "baslik": "Akbank Axess Çekilişi Ocak 2027",
-   "odul": "toplam 1.749.000 ₺",
-   "katilim": "250 ₺ harcama",
-   "son_katilim": "2027-01-17",
-   "cekilis": "2027-01-26",
-   "ilan": "2027-01-28",
-   "link": "https://www.kimkazandi.com/kampanya/akbank-axess-cekilisi-ocak-2027",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
-   "baslik": "Akbank Juzdan Çekilişi Ocak 2027",
-   "odul": "toplam 2.683.800 ₺",
-   "katilim": "1 ₺ harcama",
-   "son_katilim": "2027-01-17",
-   "cekilis": "2027-01-26",
-   "ilan": "2027-01-28",
-   "link": "https://www.kimkazandi.com/kampanya/akbank-juzdan-cekilisi-ocak-2027",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
-   "baslik": "Akbank Wings Çekilişi Ocak 2027",
-   "odul": "toplam 2.683.800 ₺",
-   "katilim": "250 ₺ harcama",
-   "son_katilim": "2027-01-17",
-   "cekilis": "2027-01-26",
-   "ilan": "2027-01-28",
-   "link": "https://www.kimkazandi.com/kampanya/akbank-wings-cekilisi-ocak-2027",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-11-28"
-  },
-  {
    "baslik": "Migros SMA Gerber Çekilişi 2026",
    "link": "https://www.markampanya.com/migros-sma-gerber-cekilisi-2026/29322/",
    "kaynak": "markampanya",
@@ -229,124 +451,6 @@
  ],
  "son_7_gun": [
   {
-   "baslik": "Komagene 20. Yıl Çekilişi",
-   "odul": "1 Kişiye iPhone 18 Pro 256 GB, 3 Kişiye Sony PlayStation 5 Digital E Chassis/Emae, 3 Kişiye Dyson Airwrap Ceramic Pink, ",
-   "katilim": "her 200 TL'ye hak",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-09",
-   "ilan": "2026-12-11",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/komagene-20-yil-cekilisi-9e79c007ac384e3d8fc0087a60bcc8fd",
-   "kaynak": "kampanyahavuzu",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "Yapı Kredi World 35. Yıl Çekilişi",
-   "odul": "1 Kişiye Maserati Grecale 2026 Model Otomobil, 3 Kişiye Alfa Romeo Tonale Diesel 2026 Model Otomobil, 35 Kişiye Iphone 1",
-   "katilim": "her 350 TL'ye hak",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-16",
-   "ilan": "2026-12-22",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd",
-   "kaynak": "kampanyahavuzu",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "Marshall ClubCard “USTA” Çekiliş Kampanyası",
-   "odul": "1 Volkswagen 2026 Caddy Style 2.0 TDI 122 PS Life DSG, 9 iPhone 17 256 GB (Hat ve Kart Hariçtir), 39 Petrol Ofisi Türkiy",
-   "katilim": "ürün şifresi",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-07",
-   "ilan": "2026-12-09",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1503",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "OKSIJEN DAYANIKLI TÜKETIM MALLARI ÇEKİLİŞ",
-   "odul": "1 Citroen Ami Dark Side 2026",
-   "katilim": "her 00 TL'ye hak",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-25",
-   "ilan": "2026-12-29",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1659",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "Fibabanka Hediyematik",
-   "odul": "4 Neo 8 GB 256 GB SSD, 4 5 1TB, 4 Neo 2 Fly More Combo (Rc-N3) +1 ödül",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-08",
-   "ilan": "2026-12-10",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1920",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "ANPA GROSS-BEYAZKAĞIT",
-   "odul": "2 TOGG 2026 MODEL",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-20",
-   "ilan": "2026-12-23",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1961",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "MİGROS NESTLE KİTKAT KAMPANYASI",
-   "odul": "3 Sony PlayStation 5 Slim Digital Edition 825 GB SSD Oyun Konsolu + 2. PS5 Kol + PS5 Şarj İstasyonu, 5 Apple Apple iPad ",
-   "katilim": "her 100 TL'ye hak",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-22",
-   "ilan": "2026-12-28",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1973",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "MİGROS DOĞANAY KAMPANYASI",
-   "odul": "5 Apple Apple iPhone 17 Pro Max 256 GB, 15 Apple Apple Airpods 4 - standart, 50 JBL JBL GO5, BLUETOOTH HOPARLÖR, IP67",
-   "katilim": "her 100 TL'ye hak",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-21",
-   "ilan": "2026-12-25",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1974",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "Vodafone Net Ev İnterneti",
-   "odul": "1 Samsung Galaxy A27 5G 6 GB 128 GB, 1 Apple 4K Wi‑Fi + Ethernet 128GB",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-08",
-   "ilan": "2026-12-10",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2049",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "GARANTİ BBVA YATIRIM KAMPANYASI",
-   "odul": "30 Apple AirPods 5 ve Kablosuz Şarj Kutusu",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-21",
-   "ilan": "2026-12-25",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2085",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
-   "baslik": "Pazarama Kasım WhatsApp Kampanyası",
-   "odul": "1 SSA441J Presage Erkek Kol Saati, 1 A05 IPI 3 Milyon Atım Akıllı Cilt Tanıma Ultra Seri Atım IPI Cihazı, 1 TY6T90TR X-F",
-   "son_katilim": "2026-11-30",
-   "cekilis": "2026-12-17",
-   "ilan": "2026-12-23",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2112",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
    "baslik": "SALDOS KOZMETİK - L'OREAL TRENDYOL KAMPANYASI",
    "odul": "5 Apple iPhone 18 Pro 256 GB, 10 Dyson v12S slim, 50 L'Oreal Kit +3 ödül",
    "katilim": "her 1.000 TL'ye hak",
@@ -355,7 +459,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2084",
    "kaynak": "cekilisevi",
-   "kalan_gun": 2
+   "kalan_gun": 0
   },
   {
    "baslik": "MİDAS EU, BIST, US BORSA İŞLEM KAMPANYASI",
@@ -366,7 +470,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2076",
    "kaynak": "cekilisevi",
-   "kalan_gun": 6
+   "kalan_gun": 4
   },
   {
    "baslik": "Castrol",
@@ -376,7 +480,7 @@
    "ilan": "2026-12-17",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2113",
    "kaynak": "cekilisevi",
-   "kalan_gun": 6
+   "kalan_gun": 4
   }
  ],
  "kaynaklar": {
@@ -418,8 +522,6 @@
     "kapsadigiYerler.8",
     "kapsadigiYerler.9",
     "katilimSartlari",
-    "mecralar.0",
-    "mecralar.1",
     "piyangoAmac",
     "resimler.0",
     "sonucTarih",
@@ -429,13 +531,13 @@
     "yuruten"
    ],
    "durum": "ok",
-   "oge": 76,
-   "yeni": 1
+   "oge": 72,
+   "yeni": 9
   },
   "kampanyahavuzu": {
    "durum": "ok",
    "oge": 10,
-   "yeni": 1
+   "yeni": 5
   },
   "kimkazandi": {
    "durum": "ok",
