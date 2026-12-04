@@ -1,18 +1,111 @@
 {
- "guncellendi": "2026-12-03T09:18+03:00",
+ "guncellendi": "2026-12-04T17:22+03:00",
  "bugun_yeni": [
   {
-   "baslik": "Vialand AVM Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye Apple iPhone Duo 256 GB, 1 Kişiye Apple iPhone 18 Pro Max 256 GB,1 Kişiye Sony Playstation 5 Slim 1 TB",
-   "katilim": "her 1.000 TL'ye hak",
-   "son_katilim": "2027-02-28",
-   "cekilis": "2027-03-15",
-   "ilan": "2027-03-19",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/vialand-avm-yeni-yil-cekilisi-ba0dd1115d8b4e09890047f9b621519a",
+   "baslik": "Artrium AVM 10. Yıl Çekilişi",
+   "odul": "1 Kişiye Renault Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 Kişiye Samsung S26 256GB Cep Telefonu, 1 K",
+   "katilim": "her 500 TL'ye hak",
+   "son_katilim": "2027-05-23",
+   "cekilis": "2027-06-02",
+   "ilan": "2027-06-04",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/artrium-avm-10-yil-cekilisi-8dc214764f5b4513bae42c7991e2b62c",
    "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Vorwerk Turkey Thermomix Kampanyası",
+   "odul": "1 TM7 .",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-24",
+   "ilan": "2026-12-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Komagene Araç Çekilişi",
+   "odul": "1 Toyota C-HR 1.8 Hybrid FLAME e-CVT (MY'27) 2026 Model",
+   "katilim": "her 200 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-12",
+   "ilan": "2027-01-14",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2296",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Adidas ARA Yılsonu Kampanyası",
+   "odul": "1 Adidas Adizero Evo SL 1 Ayakkabı (Standart Beden) Adizero Hoodie (Unisex Standart Beden) Bir yıllık MyFitnessPal Üyeli",
+   "katilim": "her 10 TL'ye hak",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-14",
+   "ilan": "2027-01-20",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2339",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Enerjisa Kampanyası",
+   "odul": "3 Apple iPhone 17 256 GB",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-14",
+   "ilan": "2027-01-20",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2142",
+   "kaynak": "cekilisevi"
   }
  ],
  "hafta_yeni": [
+  {
+   "baslik": "Artrium AVM 10. Yıl Çekilişi",
+   "odul": "1 Kişiye Renault Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 Kişiye Samsung S26 256GB Cep Telefonu, 1 K",
+   "katilim": "her 500 TL'ye hak",
+   "son_katilim": "2027-05-23",
+   "cekilis": "2027-06-02",
+   "ilan": "2027-06-04",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/artrium-avm-10-yil-cekilisi-8dc214764f5b4513bae42c7991e2b62c",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-04"
+  },
+  {
+   "baslik": "Vorwerk Turkey Thermomix Kampanyası",
+   "odul": "1 TM7 .",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-24",
+   "ilan": "2026-12-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-04"
+  },
+  {
+   "baslik": "Komagene Araç Çekilişi",
+   "odul": "1 Toyota C-HR 1.8 Hybrid FLAME e-CVT (MY'27) 2026 Model",
+   "katilim": "her 200 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-12",
+   "ilan": "2027-01-14",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2296",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-04"
+  },
+  {
+   "baslik": "Adidas ARA Yılsonu Kampanyası",
+   "odul": "1 Adidas Adizero Evo SL 1 Ayakkabı (Standart Beden) Adizero Hoodie (Unisex Standart Beden) Bir yıllık MyFitnessPal Üyeli",
+   "katilim": "her 10 TL'ye hak",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-14",
+   "ilan": "2027-01-20",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2339",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-04"
+  },
+  {
+   "baslik": "Enerjisa Kampanyası",
+   "odul": "3 Apple iPhone 17 256 GB",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-14",
+   "ilan": "2027-01-20",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2142",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-04"
+  },
   {
    "baslik": "Vialand AVM Yeni Yıl Çekilişi",
    "odul": "1 Kişiye Apple iPhone Duo 256 GB, 1 Kişiye Apple iPhone 18 Pro Max 256 GB,1 Kişiye Sony Playstation 5 Slim 1 TB",
@@ -91,17 +184,6 @@
    "cekilis": "2027-01-25",
    "ilan": "2027-01-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2088",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-02"
-  },
-  {
-   "baslik": "Artrium AVM",
-   "odul": "1 Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 S26 256GB Cep Telefonu, 1 S25 FE 256 Cep Telefonu +7 ödül",
-   "katilim": "her 500 TL'ye hak",
-   "son_katilim": "2027-05-23",
-   "cekilis": "2027-06-02",
-   "ilan": "2027-06-04",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2223",
    "kaynak": "cekilisevi",
    "ilk_gorulme": "2026-12-02"
   },
@@ -339,7 +421,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2076",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "Castrol",
@@ -349,7 +431,7 @@
    "ilan": "2026-12-17",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2113",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "PİLOT GARAGE EKSPERTİZ KAMPANYASI",
@@ -360,7 +442,7 @@
    "ilan": "2026-12-28",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2151",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   }
  ],
  "kaynaklar": {
@@ -411,8 +493,8 @@
     "yuruten"
    ],
    "durum": "ok",
-   "oge": 71,
-   "yeni": 0
+   "oge": 75,
+   "yeni": 4
   },
   "kampanyahavuzu": {
    "durum": "ok",
@@ -425,7 +507,9 @@
    "yeni": 0
   },
   "markampanya": {
-   "durum": "hata: ConnectTimeout: HTTPSConnectionPool(host='www.markampanya.com', port=443): Max retries exceeded with url: /kategori/cekilisler/feed/ (Caused by ConnectTimeoutError(<H"
+   "durum": "ok",
+   "oge": 10,
+   "yeni": 0
   }
  },
  "not": "Gizlenenler gizle.txt'den gelir. Farklı sitelerdeki aynı çekiliş bir kez gösterilir."
