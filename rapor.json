@@ -1,46 +1,30 @@
 {
- "guncellendi": "2026-12-05T18:15+03:00",
+ "guncellendi": "2026-12-06T18:17+03:00",
  "bugun_yeni": [
   {
-   "baslik": "Enerjisa iPhone Çekilişi",
-   "odul": "3 Kişiye Apple iPhone 17 256 GB cep telefonu",
-   "katilim": "ürün şifresi",
-   "son_katilim": "2026-12-25",
-   "cekilis": "2027-01-14",
-   "ilan": "2027-01-20",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/enerjisa-iphone-cekilisi-1794fcfe05744c6cb6ad8ef3b0ed54ff",
-   "kaynak": "kampanyahavuzu"
-  },
-  {
-   "baslik": "Garanti Bankası BonusFlaş Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye Togg T10F V2 RWD Uzun Menzil 2026 Model Otomobil,2 Kişiye Vespa Primavera 150 Motosiklet,8 Kişiye Apple iPhone ",
+   "baslik": "BonusFlaş Yeni Yıl Çekilişi 2027",
+   "odul": "toplam 0 ₺",
+   "katilim": "ücretsiz",
    "son_katilim": "2027-01-15",
-   "cekilis": "2027-02-11",
+   "cekilis": "2027-02-10",
    "ilan": "2027-02-17",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/garanti-bankasi-bonusflas-cekilisi-cd1d589764b34293bf155b8bb943cbca",
-   "kaynak": "kampanyahavuzu"
-  },
-  {
-   "baslik": "Fibabanka iPhone Çekilişi",
-   "odul": "5 Kişiye Apple iPhone 18 Pro 256 GB Cep Telefonu",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-01-19",
-   "ilan": "2027-01-21",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/fibabanka-iphone-cekilisi-54cb80ba2a014ecdbb450393ae4cc053",
-   "kaynak": "kampanyahavuzu"
-  },
-  {
-   "baslik": "GAZİPAŞA AİRPORT AVM ARABA ÇEKİLİŞİ",
-   "odul": "1 OPEL CORSA EDTİON 1.2 1000HP T6ZRMO GRİ (KRİSTAL) 2026 MODEL OPEL, 1 HONDA HONDA PCK 125 2026 MODEL, 50 HEDİYE ÇEKİ (G",
-   "son_katilim": "2027-05-23",
-   "cekilis": "2027-06-06",
-   "ilan": "2027-06-08",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2266",
-   "kaynak": "cekilisevi"
+   "link": "https://www.kimkazandi.com/kampanya/bonusflas-yeni-yil-cekilisi-2027",
+   "kaynak": "kimkazandi"
   }
  ],
  "hafta_yeni": [
   {
+   "baslik": "BonusFlaş Yeni Yıl Çekilişi 2027",
+   "odul": "toplam 0 ₺",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-02-10",
+   "ilan": "2027-02-17",
+   "link": "https://www.kimkazandi.com/kampanya/bonusflas-yeni-yil-cekilisi-2027",
+   "kaynak": "kimkazandi",
+   "ilk_gorulme": "2026-12-06"
+  },
+  {
    "baslik": "Enerjisa iPhone Çekilişi",
    "odul": "3 Kişiye Apple iPhone 17 256 GB cep telefonu",
    "katilim": "ürün şifresi",
@@ -52,22 +36,22 @@
    "ilk_gorulme": "2026-12-05"
   },
   {
-   "baslik": "Garanti Bankası BonusFlaş Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye Togg T10F V2 RWD Uzun Menzil 2026 Model Otomobil,2 Kişiye Vespa Primavera 150 Motosiklet,8 Kişiye Apple iPhone ",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-02-11",
-   "ilan": "2027-02-17",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/garanti-bankasi-bonusflas-cekilisi-cd1d589764b34293bf155b8bb943cbca",
-   "kaynak": "kampanyahavuzu",
-   "ilk_gorulme": "2026-12-05"
-  },
-  {
    "baslik": "Fibabanka iPhone Çekilişi",
    "odul": "5 Kişiye Apple iPhone 18 Pro 256 GB Cep Telefonu",
    "son_katilim": "2027-01-15",
    "cekilis": "2027-01-19",
    "ilan": "2027-01-21",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/fibabanka-iphone-cekilisi-54cb80ba2a014ecdbb450393ae4cc053",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-05"
+  },
+  {
+   "baslik": "Garanti Bankası BonusFlaş Yeni Yıl Çekilişi",
+   "odul": "1 Kişiye Togg T10F V2 RWD Uzun Menzil 2026 Model Otomobil,2 Kişiye Vespa Primavera 150 Motosiklet,8 Kişiye Apple iPhone ",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-02-11",
+   "ilan": "2027-02-17",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/garanti-bankasi-bonusflas-cekilisi-cd1d589764b34293bf155b8bb943cbca",
    "kaynak": "kampanyahavuzu",
    "ilk_gorulme": "2026-12-05"
   },
@@ -270,7 +254,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2076",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Castrol",
@@ -280,7 +264,7 @@
    "ilan": "2026-12-17",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2113",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "PİLOT GARAGE EKSPERTİZ KAMPANYASI",
@@ -291,7 +275,18 @@
    "ilan": "2026-12-28",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2151",
    "kaynak": "cekilisevi",
-   "kalan_gun": 5
+   "kalan_gun": 4
+  },
+  {
+   "baslik": "MİDAS KASIM-ARALIK KAMPANYASI",
+   "odul": "3 Apple Apple iPhone 18 Pro 256 GB",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-13",
+   "cekilis": "2027-01-06",
+   "ilan": "2027-01-12",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2255",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 7
   }
  ],
  "kaynaklar": {
@@ -333,7 +328,6 @@
     "kapsadigiYerler.8",
     "kapsadigiYerler.9",
     "katilimSartlari",
-    "mecralar.0",
     "piyangoAmac",
     "resimler.0",
     "sonucTarih",
@@ -344,20 +338,22 @@
    ],
    "durum": "ok",
    "oge": 76,
-   "yeni": 1
+   "yeni": 0
   },
   "kampanyahavuzu": {
    "durum": "ok",
    "oge": 10,
-   "yeni": 3
+   "yeni": 0
   },
   "kimkazandi": {
    "durum": "ok",
    "oge": 8,
-   "yeni": 0
+   "yeni": 1
   },
   "markampanya": {
-   "durum": "hata: ConnectTimeout: HTTPSConnectionPool(host='www.markampanya.com', port=443): Max retries exceeded with url: /kategori/cekilisler/feed/ (Caused by ConnectTimeoutError(<H"
+   "durum": "ok",
+   "oge": 10,
+   "yeni": 0
   }
  },
  "not": "Gizlenenler gizle.txt'den gelir. Farklı sitelerdeki aynı çekiliş bir kez gösterilir."
