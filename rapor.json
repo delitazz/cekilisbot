@@ -1,7 +1,155 @@
 {
- "guncellendi": "2026-12-09T23:00+03:00",
- "bugun_yeni": [],
+ "guncellendi": "2026-12-11T00:59+03:00",
+ "bugun_yeni": [
+  {
+   "baslik": "Dyson, SneaksUp Hediye Çeki ve Dossha Ürünleriyle Dolu 6 Advent Calendar Paketi",
+   "odul": "2 (1 adet Dyson Omega nemlendirisi saç bakım yağı(30ml) + 1 adet Dossha FirmHold Parmak detaylı ceket+ 1 adet Dossha Fir",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-25",
+   "ilan": "2026-12-30",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "TT MOBİL ARALIK ÇEKİLİŞİ",
+   "odul": "1 Apple Apple iPhone 17 Pro Max 256, 1 Sony Sony Playstation 5, 1 Philips Philips 5500 Serisi LatteGo Tam Otomatik Espre",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-15",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2345",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Bizim Yağ-A101",
+   "odul": "1 17 Pro Max 256 GB, 5 SMF03PBEU Hamur karıştırma makinesi, 5 4İN1 Taşınabilir cam hazneli pişirme sistemi +5 ödül",
+   "katilim": "her 150 TL'ye hak",
+   "son_katilim": "2027-01-10",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2185",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "AKBATI AVM",
+   "odul": "2 FİAT TOPOLINO 2026 model",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2321",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Akasya AVM",
+   "odul": "3 FİAT TOPOLINO 2026 model",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2322",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "MediaMarkt Aralık App Çekilişi",
+   "odul": "1 Apple iPhone 18 Pro Max 256 GB, 2 Apple iPhone 18 Pro 256 GB, 3 Samsung Galaxy S26 Ultra 5G 12/256GB +3 ödül",
+   "katilim": "her 1.000 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-02-03",
+   "ilan": "2027-02-05",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2350",
+   "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "Media Markt Puan Çekilişi Aralık 2026",
+   "odul": "toplam 485.000 ₺",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-05",
+   "ilan": "2027-01-07",
+   "link": "https://www.kimkazandi.com/kampanya/media-markt-puan-cekilisi-aralik-2026",
+   "kaynak": "kimkazandi"
+  }
+ ],
  "hafta_yeni": [
+  {
+   "baslik": "Dyson, SneaksUp Hediye Çeki ve Dossha Ürünleriyle Dolu 6 Advent Calendar Paketi",
+   "odul": "2 (1 adet Dyson Omega nemlendirisi saç bakım yağı(30ml) + 1 adet Dossha FirmHold Parmak detaylı ceket+ 1 adet Dossha Fir",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-25",
+   "ilan": "2026-12-30",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "TT MOBİL ARALIK ÇEKİLİŞİ",
+   "odul": "1 Apple Apple iPhone 17 Pro Max 256, 1 Sony Sony Playstation 5, 1 Philips Philips 5500 Serisi LatteGo Tam Otomatik Espre",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-15",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2345",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "Bizim Yağ-A101",
+   "odul": "1 17 Pro Max 256 GB, 5 SMF03PBEU Hamur karıştırma makinesi, 5 4İN1 Taşınabilir cam hazneli pişirme sistemi +5 ödül",
+   "katilim": "her 150 TL'ye hak",
+   "son_katilim": "2027-01-10",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2185",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "AKBATI AVM",
+   "odul": "2 FİAT TOPOLINO 2026 model",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2321",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "Akasya AVM",
+   "odul": "3 FİAT TOPOLINO 2026 model",
+   "katilim": "ücretsiz",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2322",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "MediaMarkt Aralık App Çekilişi",
+   "odul": "1 Apple iPhone 18 Pro Max 256 GB, 2 Apple iPhone 18 Pro 256 GB, 3 Samsung Galaxy S26 Ultra 5G 12/256GB +3 ödül",
+   "katilim": "her 1.000 TL'ye hak",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-02-03",
+   "ilan": "2027-02-05",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2350",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-11"
+  },
+  {
+   "baslik": "Media Markt Puan Çekilişi Aralık 2026",
+   "odul": "toplam 485.000 ₺",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-31",
+   "cekilis": "2027-01-05",
+   "ilan": "2027-01-07",
+   "link": "https://www.kimkazandi.com/kampanya/media-markt-puan-cekilisi-aralik-2026",
+   "kaynak": "kimkazandi",
+   "ilk_gorulme": "2026-12-11"
+  },
   {
    "baslik": "Sepaş Enerji Bilgi Güncelleme",
    "odul": "1 Apple Iphone 17 256 GB Cep Telefonu, 1 Dyson V12 Detect Slim Kablosuz Şarjlı Dikey Süpürge, 1 Dreame D20 Ultra Robot S",
@@ -85,75 +233,9 @@
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2266",
    "kaynak": "cekilisevi",
    "ilk_gorulme": "2026-12-05"
-  },
-  {
-   "baslik": "Artrium AVM 10. Yıl Çekilişi",
-   "odul": "1 Kişiye Renault Duster Evolutıon Turbo Tce Edc 145 HP 2026 Model Otomobil, 1 Kişiye Samsung S26 256GB Cep Telefonu, 1 K",
-   "katilim": "her 500 TL'ye hak",
-   "son_katilim": "2027-05-23",
-   "cekilis": "2027-06-02",
-   "ilan": "2027-06-04",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/artrium-avm-10-yil-cekilisi-8dc214764f5b4513bae42c7991e2b62c",
-   "kaynak": "kampanyahavuzu",
-   "ilk_gorulme": "2026-12-04"
-  },
-  {
-   "baslik": "Komagene Araç Çekilişi",
-   "odul": "1 Toyota C-HR 1.8 Hybrid FLAME e-CVT (MY'27) 2026 Model",
-   "katilim": "her 200 TL'ye hak",
-   "son_katilim": "2026-12-31",
-   "cekilis": "2027-01-12",
-   "ilan": "2027-01-14",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2296",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-04"
-  },
-  {
-   "baslik": "Vorwerk Turkey Thermomix Kampanyası",
-   "odul": "1 TM7 .",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-12-20",
-   "cekilis": "2026-12-24",
-   "ilan": "2026-12-28",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-04"
-  },
-  {
-   "baslik": "Adidas ARA Yılsonu Kampanyası",
-   "odul": "1 Adidas Adizero Evo SL 1 Ayakkabı (Standart Beden) Adizero Hoodie (Unisex Standart Beden) Bir yıllık MyFitnessPal Üyeli",
-   "katilim": "her 10 TL'ye hak",
-   "son_katilim": "2026-12-25",
-   "cekilis": "2027-01-14",
-   "ilan": "2027-01-20",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2339",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-04"
-  },
-  {
-   "baslik": "Vialand AVM Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye Apple iPhone Duo 256 GB, 1 Kişiye Apple iPhone 18 Pro Max 256 GB,1 Kişiye Sony Playstation 5 Slim 1 TB",
-   "katilim": "her 1.000 TL'ye hak",
-   "son_katilim": "2027-02-28",
-   "cekilis": "2027-03-15",
-   "ilan": "2027-03-19",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/vialand-avm-yeni-yil-cekilisi-ba0dd1115d8b4e09890047f9b621519a",
-   "kaynak": "kampanyahavuzu",
-   "ilk_gorulme": "2026-12-03"
   }
  ],
  "son_7_gun": [
-  {
-   "baslik": "PİLOT GARAGE EKSPERTİZ KAMPANYASI",
-   "odul": "1 FIAT Grande Panda BEV 83 kW S1 Elektrikli 2026 Model Otomobil",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-12-10",
-   "cekilis": "2026-12-24",
-   "ilan": "2026-12-28",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2151",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 1
-  },
   {
    "baslik": "MİDAS KASIM-ARALIK KAMPANYASI",
    "odul": "3 Apple Apple iPhone 18 Pro 256 GB",
@@ -163,7 +245,7 @@
    "ilan": "2027-01-12",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2255",
    "kaynak": "cekilisevi",
-   "kalan_gun": 4
+   "kalan_gun": 2
   },
   {
    "baslik": "Eşarj iPhone Çekilişi",
@@ -174,7 +256,7 @@
    "ilan": "2026-12-25",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/esarj-iphone-cekilisi-15e9476393e043188ba405564d8668ba",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 6
+   "kalan_gun": 4
   },
   {
    "baslik": "Avrasya Tüneli Çekilişi",
@@ -184,7 +266,7 @@
    "ilan": "2026-12-23",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1850",
    "kaynak": "cekilisevi",
-   "kalan_gun": 6
+   "kalan_gun": 4
   },
   {
    "baslik": "AK YATIRIM",
@@ -195,7 +277,7 @@
    "ilan": "2026-12-24",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1900",
    "kaynak": "cekilisevi",
-   "kalan_gun": 6
+   "kalan_gun": 4
   },
   {
    "baslik": "CCİNEXT",
@@ -206,7 +288,7 @@
    "ilan": "2027-01-13",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2180",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 5
   }
  ],
  "kaynaklar": {
@@ -248,7 +330,6 @@
     "kapsadigiYerler.8",
     "kapsadigiYerler.9",
     "katilimSartlari",
-    "mecralar.0",
     "piyangoAmac",
     "resimler.0",
     "sonucTarih",
@@ -258,8 +339,8 @@
     "yuruten"
    ],
    "durum": "ok",
-   "oge": 77,
-   "yeni": 0
+   "oge": 81,
+   "yeni": 6
   },
   "kampanyahavuzu": {
    "durum": "ok",
@@ -269,7 +350,7 @@
   "kimkazandi": {
    "durum": "ok",
    "oge": 8,
-   "yeni": 0
+   "yeni": 1
   },
   "markampanya": {
    "durum": "ok",
