@@ -1,18 +1,88 @@
 {
- "guncellendi": "2026-12-12T01:54+03:00",
+ "guncellendi": "2026-12-13T00:36+03:00",
  "bugun_yeni": [
   {
-   "baslik": "Komagene Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye 2026 Model Toyota C-HR Hybrid Otomobil",
-   "katilim": "her 200 TL'ye hak",
-   "son_katilim": "2026-12-31",
-   "cekilis": "2027-01-12",
-   "ilan": "2027-01-14",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/komagene-yeni-yil-cekilisi-e3b40085b3a247049f9974a6c3fd2c0c",
+   "baslik": "Sepaş Enerji Çekilişi",
+   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
+   "son_katilim": "2027-03-01",
+   "cekilis": "2027-03-18",
+   "ilan": "2027-03-22",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
    "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Akasya AVM Yeni Yıl Çekilişi",
+   "odul": "3 Kişiye FİAT TOPOLINO 6kW 8HP - 5,5kWh Otomatik 2026 model",
+   "katilim": "her 3.000 TL'ye hak",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akasya-avm-yeni-yil-cekilisi-1f1c31491b8d411fb72ddd3bc7cf2f17",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Akbatı AVM Yeni Yıl Çekilişi",
+   "odul": "2 Kişiye FİAT TOPOLINO 6kW 8HP – 5,5kWh Otomatik 2026 model",
+   "katilim": "her 2.000 TL'ye hak",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbati-avm-yeni-yil-cekilisi-c87343cfa1c9480690f3d977e2ecaf21",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "ESENGÜL HONDA KAMPANYASI",
+   "odul": "2 Honda Honda EM1 e 2023 Model Elektrikli Motosiklet",
+   "katilim": "her 70.000 TL'ye hak",
+   "son_katilim": "2026-12-28",
+   "cekilis": "2027-01-18",
+   "ilan": "2027-01-22",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2371",
+   "kaynak": "cekilisevi"
   }
  ],
  "hafta_yeni": [
+  {
+   "baslik": "Sepaş Enerji Çekilişi",
+   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
+   "son_katilim": "2027-03-01",
+   "cekilis": "2027-03-18",
+   "ilan": "2027-03-22",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-13"
+  },
+  {
+   "baslik": "Akasya AVM Yeni Yıl Çekilişi",
+   "odul": "3 Kişiye FİAT TOPOLINO 6kW 8HP - 5,5kWh Otomatik 2026 model",
+   "katilim": "her 3.000 TL'ye hak",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akasya-avm-yeni-yil-cekilisi-1f1c31491b8d411fb72ddd3bc7cf2f17",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-13"
+  },
+  {
+   "baslik": "Akbatı AVM Yeni Yıl Çekilişi",
+   "odul": "2 Kişiye FİAT TOPOLINO 6kW 8HP – 5,5kWh Otomatik 2026 model",
+   "katilim": "her 2.000 TL'ye hak",
+   "son_katilim": "2027-01-15",
+   "cekilis": "2027-01-23",
+   "ilan": "2027-01-28",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbati-avm-yeni-yil-cekilisi-c87343cfa1c9480690f3d977e2ecaf21",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-13"
+  },
+  {
+   "baslik": "ESENGÜL HONDA KAMPANYASI",
+   "odul": "2 Honda Honda EM1 e 2023 Model Elektrikli Motosiklet",
+   "katilim": "her 70.000 TL'ye hak",
+   "son_katilim": "2026-12-28",
+   "cekilis": "2027-01-18",
+   "ilan": "2027-01-22",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2371",
+   "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-13"
+  },
   {
    "baslik": "Komagene Yeni Yıl Çekilişi",
    "odul": "1 Kişiye 2026 Model Toyota C-HR Hybrid Otomobil",
@@ -43,28 +113,6 @@
    "cekilis": "2026-12-25",
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-11"
-  },
-  {
-   "baslik": "AKBATI AVM",
-   "odul": "2 FİAT TOPOLINO 2026 model",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-01-23",
-   "ilan": "2027-01-28",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2321",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-11"
-  },
-  {
-   "baslik": "Akasya AVM",
-   "odul": "3 FİAT TOPOLINO 2026 model",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-01-23",
-   "ilan": "2027-01-28",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2322",
    "kaynak": "cekilisevi",
    "ilk_gorulme": "2026-12-11"
   },
@@ -102,16 +150,6 @@
    "ilk_gorulme": "2026-12-11"
   },
   {
-   "baslik": "Sepaş Enerji Bilgi Güncelleme",
-   "odul": "1 Apple Iphone 17 256 GB Cep Telefonu, 1 Dyson V12 Detect Slim Kablosuz Şarjlı Dikey Süpürge, 1 Dreame D20 Ultra Robot S",
-   "son_katilim": "2027-03-01",
-   "cekilis": "2027-03-18",
-   "ilan": "2027-03-22",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2159",
-   "kaynak": "cekilisevi",
-   "ilk_gorulme": "2026-12-07"
-  },
-  {
    "baslik": "MİDAS 17 ARALIK KAMPANYASI",
    "odul": "5 Pegasus 500.000 Pegasus-BolBol puan (*Hediye çekleri 30.11.2027 tarihine kadar www.flypgs.com web sitesinden veya Pega",
    "katilim": "ücretsiz",
@@ -132,17 +170,6 @@
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2294",
    "kaynak": "cekilisevi",
    "ilk_gorulme": "2026-12-07"
-  },
-  {
-   "baslik": "BonusFlaş Yeni Yıl Çekilişi 2027",
-   "odul": "toplam 4.428.922 ₺",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-02-10",
-   "ilan": "2027-02-17",
-   "link": "https://www.kimkazandi.com/kampanya/bonusflas-yeni-yil-cekilisi-2027",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-12-06"
   }
  ],
  "son_7_gun": [
@@ -155,7 +182,7 @@
    "ilan": "2027-01-12",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2255",
    "kaynak": "cekilisevi",
-   "kalan_gun": 1
+   "kalan_gun": 0
   },
   {
    "baslik": "Eşarj iPhone Çekilişi",
@@ -166,7 +193,7 @@
    "ilan": "2026-12-25",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/esarj-iphone-cekilisi-15e9476393e043188ba405564d8668ba",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "Avrasya Tüneli Çekilişi",
@@ -176,7 +203,7 @@
    "ilan": "2026-12-23",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1850",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "AK YATIRIM",
@@ -187,7 +214,7 @@
    "ilan": "2026-12-24",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1900",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "CCİNEXT",
@@ -198,19 +225,105 @@
    "ilan": "2027-01-13",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2180",
    "kaynak": "cekilisevi",
-   "kalan_gun": 4
+   "kalan_gun": 3
+  },
+  {
+   "baslik": "Akbank Mobil Çekilişi",
+   "odul": "3 Kişiye iPhone Duo 512 GB cep telefonu,10 Kişiye iPhone 16 256 GB cep telefonu,10 Kişiye Sony PlayStation 5 825 GB SSD,",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-28",
+   "ilan": "2026-12-30",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-mobil-cekilisi-7893b775ebc64ea38e40f8b55e501b32",
+   "kaynak": "kampanyahavuzu",
+   "kalan_gun": 7
+  },
+  {
+   "baslik": "NEFESİM RESTORAN LİMİTED ŞİRKETİ",
+   "odul": "1 YENİ CLİO EVOLUTİON PLUS TOE EDO 115 HP 2026 MODEL OTOMOBİL",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-25",
+   "ilan": "2026-12-29",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2000",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 7
+  },
+  {
+   "baslik": "Vorwerk Turkey Thermomix Kampanyası",
+   "odul": "1 TM7 .",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-24",
+   "ilan": "2026-12-28",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 7
+  },
+  {
+   "baslik": "Dyson, SneaksUp Hediye Çeki ve Dossha Ürünleriyle Dolu 6 Advent Calendar Paketi",
+   "odul": "2 (1 adet Dyson Omega nemlendirisi saç bakım yağı(30ml) + 1 adet Dossha FirmHold Parmak detaylı ceket+ 1 adet Dossha Fir",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-20",
+   "cekilis": "2026-12-25",
+   "ilan": "2026-12-30",
+   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
+   "kaynak": "cekilisevi",
+   "kalan_gun": 7
   }
  ],
  "kaynaklar": {
   "cekilisevi": {
+   "detay_alanlari": [
+    "asilAdet",
+    "asilSonBasvuruTarihi",
+    "baslik",
+    "cekilisAdresi",
+    "cekiliseKatilmaSekilVeSartlari",
+    "digerHususlar",
+    "duzenleyen",
+    "gazeteAdi",
+    "gazeteYayinTarihi",
+    "id",
+    "ikramiyeTeslimTarihi",
+    "izinSayisi",
+    "izinTarihi",
+    "kampanyaBaslangicTarihi",
+    "kampanyaBitisTarihi",
+    "kapsadigiYerler.0",
+    "kapsadigiYerler.1",
+    "kapsadigiYerler.10",
+    "kapsadigiYerler.11",
+    "kapsadigiYerler.12",
+    "kapsadigiYerler.13",
+    "kapsadigiYerler.14",
+    "kapsadigiYerler.15",
+    "kapsadigiYerler.16",
+    "kapsadigiYerler.17",
+    "kapsadigiYerler.18",
+    "kapsadigiYerler.19",
+    "kapsadigiYerler.2",
+    "kapsadigiYerler.3",
+    "kapsadigiYerler.4",
+    "kapsadigiYerler.5",
+    "kapsadigiYerler.6",
+    "kapsadigiYerler.7",
+    "kapsadigiYerler.8",
+    "kapsadigiYerler.9",
+    "katilimSartlari",
+    "piyangoAmac",
+    "sonucTarih",
+    "tarih",
+    "yedekAdet",
+    "yedekSonBasvuruTarihi",
+    "yuruten"
+   ],
    "durum": "ok",
-   "oge": 81,
-   "yeni": 0
+   "oge": 82,
+   "yeni": 1
   },
   "kampanyahavuzu": {
    "durum": "ok",
    "oge": 10,
-   "yeni": 1
+   "yeni": 3
   },
   "kimkazandi": {
    "durum": "ok",
