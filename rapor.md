@@ -1,9 +1,9 @@
 # Çekiliş raporu — 13.12.2026
 
 ## Bugün yeni (4)
-- [Sepaş Enerji Çekilişi](https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea) — 1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON  — son: 01.03
 - [Akasya AVM Yeni Yıl Çekilişi](https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akasya-avm-yeni-yil-cekilisi-1f1c31491b8d411fb72ddd3bc7cf2f17) — 3 Kişiye FİAT TOPOLINO 6kW 8HP - 5,5kWh Otomatik 2026 model — her 3.000 TL'ye hak — son: ?
 - [Akbatı AVM Yeni Yıl Çekilişi](https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbati-avm-yeni-yil-cekilisi-c87343cfa1c9480690f3d977e2ecaf21) — 2 Kişiye FİAT TOPOLINO 6kW 8HP – 5,5kWh Otomatik 2026 model — her 2.000 TL'ye hak — son: 15.01
+- [Sepaş Enerji Çekilişi](https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea) — 1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON  — son: 01.03
 - [ESENGÜL HONDA KAMPANYASI](https://www.cekilisevi.gov.tr/cekilis-detay/2371) — 2 Honda Honda EM1 e 2023 Model Elektrikli Motosiklet — her 70.000 TL'ye hak — son: 28.12
 
 ## Son katılımına 7 gün kalanlar (9)

@@ -1,15 +1,6 @@
 {
- "guncellendi": "2026-12-13T00:36+03:00",
+ "guncellendi": "2026-12-13T23:56+03:00",
  "bugun_yeni": [
-  {
-   "baslik": "Sepaş Enerji Çekilişi",
-   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
-   "son_katilim": "2027-03-01",
-   "cekilis": "2027-03-18",
-   "ilan": "2027-03-22",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
-   "kaynak": "kampanyahavuzu"
-  },
   {
    "baslik": "Akasya AVM Yeni Yıl Çekilişi",
    "odul": "3 Kişiye FİAT TOPOLINO 6kW 8HP - 5,5kWh Otomatik 2026 model",
@@ -27,6 +18,15 @@
    "cekilis": "2027-01-23",
    "ilan": "2027-01-28",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbati-avm-yeni-yil-cekilisi-c87343cfa1c9480690f3d977e2ecaf21",
+   "kaynak": "kampanyahavuzu"
+  },
+  {
+   "baslik": "Sepaş Enerji Çekilişi",
+   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
+   "son_katilim": "2027-03-01",
+   "cekilis": "2027-03-18",
+   "ilan": "2027-03-22",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
    "kaynak": "kampanyahavuzu"
   },
   {
@@ -42,16 +42,6 @@
  ],
  "hafta_yeni": [
   {
-   "baslik": "Sepaş Enerji Çekilişi",
-   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
-   "son_katilim": "2027-03-01",
-   "cekilis": "2027-03-18",
-   "ilan": "2027-03-22",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
-   "kaynak": "kampanyahavuzu",
-   "ilk_gorulme": "2026-12-13"
-  },
-  {
    "baslik": "Akasya AVM Yeni Yıl Çekilişi",
    "odul": "3 Kişiye FİAT TOPOLINO 6kW 8HP - 5,5kWh Otomatik 2026 model",
    "katilim": "her 3.000 TL'ye hak",
@@ -69,6 +59,16 @@
    "cekilis": "2027-01-23",
    "ilan": "2027-01-28",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbati-avm-yeni-yil-cekilisi-c87343cfa1c9480690f3d977e2ecaf21",
+   "kaynak": "kampanyahavuzu",
+   "ilk_gorulme": "2026-12-13"
+  },
+  {
+   "baslik": "Sepaş Enerji Çekilişi",
+   "odul": "1 Kişiye Apple iPhone 17 256 GB Cep Telefonu,1 Kişiye DYSON V12 Detect Slim Absolute Kablosuz Şarjlı Dikey Süpürge,1 Kiş",
+   "son_katilim": "2027-03-01",
+   "cekilis": "2027-03-18",
+   "ilan": "2027-03-22",
+   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/sepas-enerji-cekilisi-275964180636439eb28260f0708b73ea",
    "kaynak": "kampanyahavuzu",
    "ilk_gorulme": "2026-12-13"
   },
@@ -272,50 +272,6 @@
  ],
  "kaynaklar": {
   "cekilisevi": {
-   "detay_alanlari": [
-    "asilAdet",
-    "asilSonBasvuruTarihi",
-    "baslik",
-    "cekilisAdresi",
-    "cekiliseKatilmaSekilVeSartlari",
-    "digerHususlar",
-    "duzenleyen",
-    "gazeteAdi",
-    "gazeteYayinTarihi",
-    "id",
-    "ikramiyeTeslimTarihi",
-    "izinSayisi",
-    "izinTarihi",
-    "kampanyaBaslangicTarihi",
-    "kampanyaBitisTarihi",
-    "kapsadigiYerler.0",
-    "kapsadigiYerler.1",
-    "kapsadigiYerler.10",
-    "kapsadigiYerler.11",
-    "kapsadigiYerler.12",
-    "kapsadigiYerler.13",
-    "kapsadigiYerler.14",
-    "kapsadigiYerler.15",
-    "kapsadigiYerler.16",
-    "kapsadigiYerler.17",
-    "kapsadigiYerler.18",
-    "kapsadigiYerler.19",
-    "kapsadigiYerler.2",
-    "kapsadigiYerler.3",
-    "kapsadigiYerler.4",
-    "kapsadigiYerler.5",
-    "kapsadigiYerler.6",
-    "kapsadigiYerler.7",
-    "kapsadigiYerler.8",
-    "kapsadigiYerler.9",
-    "katilimSartlari",
-    "piyangoAmac",
-    "sonucTarih",
-    "tarih",
-    "yedekAdet",
-    "yedekSonBasvuruTarihi",
-    "yuruten"
-   ],
    "durum": "ok",
    "oge": 82,
    "yeni": 1
