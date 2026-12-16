@@ -2191,6 +2191,23 @@
    "taban": false,
    "uid": "kampanyahavuzu:yapi-kredi-world-35-yil-cekilisi-01e1eecacd734c589e97ad6ed0a3fbfd"
   },
+  "kimkazandi:a101-bizim-yag-cekilisi": {
+   "baslik": "A101 Bizim Yağ Çekilişi",
+   "cekilis": "2027-01-19",
+   "detay": true,
+   "gizli": false,
+   "ilan": "2027-01-21",
+   "ilk_gorulme": "2026-12-16",
+   "katilim": "150 ₺ harcama",
+   "kaynak": "kimkazandi",
+   "kopya": false,
+   "link": "https://www.kimkazandi.com/kampanya/a101-bizim-yag-cekilisi",
+   "odul": "toplam 0 ₺",
+   "son_gorulme": "2026-12-16",
+   "son_katilim": "2027-01-10",
+   "taban": false,
+   "uid": "kimkazandi:a101-bizim-yag-cekilisi"
+  },
   "kimkazandi:agesa-mobil-cekilisi-aralik-2026": {
    "baslik": "AgeSA Mobil Çekilişi Aralık 2026",
    "cekilis": "2027-02-22",

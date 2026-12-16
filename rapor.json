@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-16T04:55+03:00",
+ "guncellendi": "2026-12-16T19:43+03:00",
  "bugun_yeni": [
   {
    "baslik": "Butterfly World ile 2027'nin Şanslısı Sen Ol!",
@@ -10,6 +10,16 @@
    "ilan": "2027-04-09",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2367",
    "kaynak": "cekilisevi"
+  },
+  {
+   "baslik": "A101 Bizim Yağ Çekilişi",
+   "odul": "toplam 0 ₺",
+   "katilim": "150 ₺ harcama",
+   "son_katilim": "2027-01-10",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.kimkazandi.com/kampanya/a101-bizim-yag-cekilisi",
+   "kaynak": "kimkazandi"
   }
  ],
  "hafta_yeni": [
@@ -22,6 +32,17 @@
    "ilan": "2027-04-09",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2367",
    "kaynak": "cekilisevi",
+   "ilk_gorulme": "2026-12-16"
+  },
+  {
+   "baslik": "A101 Bizim Yağ Çekilişi",
+   "odul": "toplam 0 ₺",
+   "katilim": "150 ₺ harcama",
+   "son_katilim": "2027-01-10",
+   "cekilis": "2027-01-19",
+   "ilan": "2027-01-21",
+   "link": "https://www.kimkazandi.com/kampanya/a101-bizim-yag-cekilisi",
+   "kaynak": "kimkazandi",
    "ilk_gorulme": "2026-12-16"
   },
   {
@@ -233,39 +254,6 @@
  ],
  "kaynaklar": {
   "cekilisevi": {
-   "detay_alanlari": [
-    "asilAdet",
-    "asilSonBasvuruTarihi",
-    "baslik",
-    "cekilisAdresi",
-    "cekiliseKatilmaSekilVeSartlari",
-    "digerHususlar",
-    "duzenleyen",
-    "gazeteAdi",
-    "gazeteYayinTarihi",
-    "id",
-    "ikramiyeTeslimTarihi",
-    "izinSayisi",
-    "izinTarihi",
-    "kampanyaBaslangicTarihi",
-    "kampanyaBitisTarihi",
-    "kapsadigiYerler.0",
-    "katilimSartlari",
-    "mecralar.0",
-    "mecralar.1",
-    "mecralar.2",
-    "piyangoAmac",
-    "resimler.0",
-    "resimler.1",
-    "resimler.2",
-    "resimler.3",
-    "resimler.4",
-    "sonucTarih",
-    "tarih",
-    "yedekAdet",
-    "yedekSonBasvuruTarihi",
-    "yuruten"
-   ],
    "durum": "ok",
    "oge": 80,
    "yeni": 1
@@ -278,7 +266,7 @@
   "kimkazandi": {
    "durum": "ok",
    "oge": 8,
-   "yeni": 0
+   "yeni": 1
   },
   "markampanya": {
    "durum": "ok",

@@ -1,7 +1,8 @@
 # Çekiliş raporu — 16.12.2026
 
-## Bugün yeni (1)
+## Bugün yeni (2)
 - [Butterfly World ile 2027'nin Şanslısı Sen Ol!](https://www.cekilisevi.gov.tr/cekilis-detay/2367) — 1 TOGG T10F V2 RWD Uzun Menzil Kula Krem Rengi, Deri koltukl — ücretsiz — son: 31.03
+- [A101 Bizim Yağ Çekilişi](https://www.kimkazandi.com/kampanya/a101-bizim-yag-cekilisi) — toplam 0 ₺ — 150 ₺ harcama — son: 10.01
 
 ## Son katılımına 7 gün kalanlar (7)
 - [CCİNEXT](https://www.cekilisevi.gov.tr/cekilis-detay/2180) — son: 16.12 (0 gün)
