@@ -1,27 +1,6 @@
 {
- "guncellendi": "2026-12-16T19:43+03:00",
- "bugun_yeni": [
-  {
-   "baslik": "Butterfly World ile 2027'nin Şanslısı Sen Ol!",
-   "odul": "1 TOGG T10F V2 RWD Uzun Menzil Kula Krem Rengi, Deri koltuklar, Panoramik cam tavan, 4 I Phone 18 Pro 256 GB, 5 I Pad A1",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-03-31",
-   "cekilis": "2027-04-07",
-   "ilan": "2027-04-09",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2367",
-   "kaynak": "cekilisevi"
-  },
-  {
-   "baslik": "A101 Bizim Yağ Çekilişi",
-   "odul": "toplam 0 ₺",
-   "katilim": "150 ₺ harcama",
-   "son_katilim": "2027-01-10",
-   "cekilis": "2027-01-19",
-   "ilan": "2027-01-21",
-   "link": "https://www.kimkazandi.com/kampanya/a101-bizim-yag-cekilisi",
-   "kaynak": "kimkazandi"
-  }
- ],
+ "guncellendi": "2026-12-17T15:25+03:00",
+ "bugun_yeni": [],
  "hafta_yeni": [
   {
    "baslik": "Butterfly World ile 2027'nin Şanslısı Sen Ol!",
@@ -36,7 +15,7 @@
   },
   {
    "baslik": "A101 Bizim Yağ Çekilişi",
-   "odul": "toplam 0 ₺",
+   "odul": "toplam 1.423.379 ₺",
    "katilim": "150 ₺ harcama",
    "son_katilim": "2027-01-10",
    "cekilis": "2027-01-19",
@@ -178,17 +157,6 @@
  ],
  "son_7_gun": [
   {
-   "baslik": "CCİNEXT",
-   "odul": "5 Antalya 24-27 Nisan 2027 tarihleri arasında Antalya Kemer RAI Premium Otel – DBL oda, 3 gece 4 gün ultra her şey dahil",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-12-16",
-   "cekilis": "2027-01-07",
-   "ilan": "2027-01-13",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2180",
-   "kaynak": "cekilisevi",
-   "kalan_gun": 0
-  },
-  {
    "baslik": "Akbank Mobil Çekilişi",
    "odul": "3 Kişiye iPhone Duo 512 GB cep telefonu,10 Kişiye iPhone 16 256 GB cep telefonu,10 Kişiye Sony PlayStation 5 825 GB SSD,",
    "son_katilim": "2026-12-20",
@@ -196,7 +164,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-mobil-cekilisi-7893b775ebc64ea38e40f8b55e501b32",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 4
+   "kalan_gun": 3
   },
   {
    "baslik": "NEFESİM RESTORAN LİMİTED ŞİRKETİ",
@@ -206,7 +174,7 @@
    "ilan": "2026-12-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2000",
    "kaynak": "cekilisevi",
-   "kalan_gun": 4
+   "kalan_gun": 3
   },
   {
    "baslik": "Vorwerk Turkey Thermomix Kampanyası",
@@ -217,7 +185,7 @@
    "ilan": "2026-12-28",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
    "kaynak": "cekilisevi",
-   "kalan_gun": 4
+   "kalan_gun": 3
   },
   {
    "baslik": "Dyson, SneaksUp Hediye Çeki ve Dossha Ürünleriyle Dolu 6 Advent Calendar Paketi",
@@ -228,7 +196,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
    "kaynak": "cekilisevi",
-   "kalan_gun": 4
+   "kalan_gun": 3
   },
   {
    "baslik": "40. Yılımıza Özel Dev Piyango",
@@ -239,7 +207,7 @@
    "ilan": "2026-12-31",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1867",
    "kaynak": "cekilisevi",
-   "kalan_gun": 5
+   "kalan_gun": 4
   },
   {
    "baslik": "Hacı Altınel - Altınel Akü Market",
@@ -249,14 +217,14 @@
    "ilan": "2026-12-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1660",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   }
  ],
  "kaynaklar": {
   "cekilisevi": {
    "durum": "ok",
-   "oge": 80,
-   "yeni": 1
+   "oge": 79,
+   "yeni": 0
   },
   "kampanyahavuzu": {
    "durum": "ok",
@@ -266,7 +234,7 @@
   "kimkazandi": {
    "durum": "ok",
    "oge": 8,
-   "yeni": 1
+   "yeni": 0
   },
   "markampanya": {
    "durum": "ok",
