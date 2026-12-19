@@ -1,46 +1,6 @@
 {
- "guncellendi": "2026-12-18T15:00+03:00",
- "bugun_yeni": [
-  {
-   "baslik": "BPN ÇEKİLİŞ KAMPANYASI",
-   "odul": "1 Apple Apple iPhone 18 Pro 256 GB, 1 Apple Apple Watch Series 12 42 mm, 1 Apple Apple AirPods Pro 3",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-31",
-   "cekilis": "2027-02-25",
-   "ilan": "2027-03-03",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2399",
-   "kaynak": "cekilisevi"
-  },
-  {
-   "baslik": "AKBANK PORSCHE ÇEKİLİŞİ",
-   "odul": "1 Porsche Porsche Macan 4 2026 Model Otomobil",
-   "son_katilim": "2027-03-31",
-   "cekilis": "2027-04-26",
-   "ilan": "2027-04-30",
-   "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2425",
-   "kaynak": "cekilisevi"
-  },
-  {
-   "baslik": "Türk Telekom Prime Çekilişi Aralık 2026",
-   "odul": "toplam 285.737 ₺",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-12-25",
-   "cekilis": "2027-01-15",
-   "ilan": "2027-01-21",
-   "link": "https://www.kimkazandi.com/kampanya/turk-telekom-prime-cekilisi-aralik-2026",
-   "kaynak": "kimkazandi"
-  },
-  {
-   "baslik": "Fibabanka Hediyematik Çekilişi Ocak 2027",
-   "odul": "toplam 689.995 ₺",
-   "katilim": "ücretsiz",
-   "son_katilim": "2027-01-15",
-   "cekilis": "2027-01-19",
-   "ilan": "2027-01-21",
-   "link": "https://www.kimkazandi.com/kampanya/fibabanka-hediyematik-cekilisi-ocak-2027",
-   "kaynak": "kimkazandi"
-  }
- ],
+ "guncellendi": "2026-12-19T14:31+03:00",
+ "bugun_yeni": [],
  "hafta_yeni": [
   {
    "baslik": "BPN ÇEKİLİŞ KAMPANYASI",
@@ -64,17 +24,6 @@
    "ilk_gorulme": "2026-12-18"
   },
   {
-   "baslik": "Türk Telekom Prime Çekilişi Aralık 2026",
-   "odul": "toplam 285.737 ₺",
-   "katilim": "ücretsiz",
-   "son_katilim": "2026-12-25",
-   "cekilis": "2027-01-15",
-   "ilan": "2027-01-21",
-   "link": "https://www.kimkazandi.com/kampanya/turk-telekom-prime-cekilisi-aralik-2026",
-   "kaynak": "kimkazandi",
-   "ilk_gorulme": "2026-12-18"
-  },
-  {
    "baslik": "Fibabanka Hediyematik Çekilişi Ocak 2027",
    "odul": "toplam 689.995 ₺",
    "katilim": "ücretsiz",
@@ -82,6 +31,17 @@
    "cekilis": "2027-01-19",
    "ilan": "2027-01-21",
    "link": "https://www.kimkazandi.com/kampanya/fibabanka-hediyematik-cekilisi-ocak-2027",
+   "kaynak": "kimkazandi",
+   "ilk_gorulme": "2026-12-18"
+  },
+  {
+   "baslik": "Türk Telekom Prime Çekilişi Aralık 2026",
+   "odul": "toplam 285.737 ₺",
+   "katilim": "ücretsiz",
+   "son_katilim": "2026-12-25",
+   "cekilis": "2027-01-15",
+   "ilan": "2027-01-21",
+   "link": "https://www.kimkazandi.com/kampanya/turk-telekom-prime-cekilisi-aralik-2026",
    "kaynak": "kimkazandi",
    "ilk_gorulme": "2026-12-18"
   },
@@ -170,17 +130,6 @@
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2371",
    "kaynak": "cekilisevi",
    "ilk_gorulme": "2026-12-13"
-  },
-  {
-   "baslik": "Komagene Yeni Yıl Çekilişi",
-   "odul": "1 Kişiye 2026 Model Toyota C-HR Hybrid Otomobil",
-   "katilim": "her 200 TL'ye hak",
-   "son_katilim": "2026-12-31",
-   "cekilis": "2027-01-12",
-   "ilan": "2027-01-14",
-   "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/komagene-yeni-yil-cekilisi-e3b40085b3a247049f9974a6c3fd2c0c",
-   "kaynak": "kampanyahavuzu",
-   "ilk_gorulme": "2026-12-12"
   }
  ],
  "son_7_gun": [
@@ -192,7 +141,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/akbank-mobil-cekilisi-7893b775ebc64ea38e40f8b55e501b32",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 2
+   "kalan_gun": 1
   },
   {
    "baslik": "NEFESİM RESTORAN LİMİTED ŞİRKETİ",
@@ -202,7 +151,7 @@
    "ilan": "2026-12-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2000",
    "kaynak": "cekilisevi",
-   "kalan_gun": 2
+   "kalan_gun": 1
   },
   {
    "baslik": "Vorwerk Turkey Thermomix Kampanyası",
@@ -213,7 +162,7 @@
    "ilan": "2026-12-28",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2299",
    "kaynak": "cekilisevi",
-   "kalan_gun": 2
+   "kalan_gun": 1
   },
   {
    "baslik": "Dyson, SneaksUp Hediye Çeki ve Dossha Ürünleriyle Dolu 6 Advent Calendar Paketi",
@@ -224,7 +173,7 @@
    "ilan": "2026-12-30",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2315",
    "kaynak": "cekilisevi",
-   "kalan_gun": 2
+   "kalan_gun": 1
   },
   {
    "baslik": "40. Yılımıza Özel Dev Piyango",
@@ -235,7 +184,7 @@
    "ilan": "2026-12-31",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1867",
    "kaynak": "cekilisevi",
-   "kalan_gun": 3
+   "kalan_gun": 2
   },
   {
    "baslik": "Hacı Altınel - Altınel Akü Market",
@@ -245,7 +194,7 @@
    "ilan": "2026-12-29",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/1660",
    "kaynak": "cekilisevi",
-   "kalan_gun": 5
+   "kalan_gun": 4
   },
   {
    "baslik": "Enerjisa iPhone Çekilişi",
@@ -256,7 +205,7 @@
    "ilan": "2027-01-20",
    "link": "https://www.kampanyahavuzu.com/Kampanya/KampanyaDetay/enerjisa-iphone-cekilisi-1794fcfe05744c6cb6ad8ef3b0ed54ff",
    "kaynak": "kampanyahavuzu",
-   "kalan_gun": 7
+   "kalan_gun": 6
   },
   {
    "baslik": "Adidas ARA Yılsonu Kampanyası",
@@ -267,7 +216,7 @@
    "ilan": "2027-01-20",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2339",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   },
   {
    "baslik": "TT MOBİL ARALIK ÇEKİLİŞİ",
@@ -278,7 +227,7 @@
    "ilan": "2027-01-21",
    "link": "https://www.cekilisevi.gov.tr/cekilis-detay/2345",
    "kaynak": "cekilisevi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   },
   {
    "baslik": "Türk Telekom Prime Çekilişi Aralık 2026",
@@ -289,58 +238,14 @@
    "ilan": "2027-01-21",
    "link": "https://www.kimkazandi.com/kampanya/turk-telekom-prime-cekilisi-aralik-2026",
    "kaynak": "kimkazandi",
-   "kalan_gun": 7
+   "kalan_gun": 6
   }
  ],
  "kaynaklar": {
   "cekilisevi": {
-   "detay_alanlari": [
-    "asilAdet",
-    "asilSonBasvuruTarihi",
-    "baslik",
-    "cekilisAdresi",
-    "cekiliseKatilmaSekilVeSartlari",
-    "digerHususlar",
-    "duzenleyen",
-    "gazeteAdi",
-    "gazeteYayinTarihi",
-    "id",
-    "ikramiyeTeslimTarihi",
-    "izinSayisi",
-    "izinTarihi",
-    "kampanyaBaslangicTarihi",
-    "kampanyaBitisTarihi",
-    "kapsadigiYerler.0",
-    "kapsadigiYerler.1",
-    "kapsadigiYerler.10",
-    "kapsadigiYerler.11",
-    "kapsadigiYerler.12",
-    "kapsadigiYerler.13",
-    "kapsadigiYerler.14",
-    "kapsadigiYerler.15",
-    "kapsadigiYerler.16",
-    "kapsadigiYerler.17",
-    "kapsadigiYerler.18",
-    "kapsadigiYerler.19",
-    "kapsadigiYerler.2",
-    "kapsadigiYerler.3",
-    "kapsadigiYerler.4",
-    "kapsadigiYerler.5",
-    "kapsadigiYerler.6",
-    "kapsadigiYerler.7",
-    "kapsadigiYerler.8",
-    "kapsadigiYerler.9",
-    "katilimSartlari",
-    "piyangoAmac",
-    "sonucTarih",
-    "tarih",
-    "yedekAdet",
-    "yedekSonBasvuruTarihi",
-    "yuruten"
-   ],
    "durum": "ok",
    "oge": 81,
-   "yeni": 2
+   "yeni": 0
   },
   "kampanyahavuzu": {
    "durum": "ok",
@@ -350,7 +255,7 @@
   "kimkazandi": {
    "durum": "ok",
    "oge": 8,
-   "yeni": 2
+   "yeni": 0
   },
   "markampanya": {
    "durum": "hata: ConnectTimeout: HTTPSConnectionPool(host='www.markampanya.com', port=443): Max retries exceeded with url: /kategori/cekilisler/feed/ (Caused by ConnectTimeoutError(<H"
